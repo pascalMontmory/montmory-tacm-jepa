@@ -1,0 +1,95 @@
+# Montmory TACM-JEPA
+
+[English](README.en.md) · [Audit mathématique](mathematical_audit/) · [Littérature](literature/) · [Protocoles](protocols/) · [Données](results/) · [Reproduction](README.en.md#reproduce)
+
+**Premier bilan CPU du 17 décembre 2026.** La piste la plus utile est une variable
+de contrôle centrée qui exploite la moyenne du lot. La mémoire markovienne
+n'a pas démontré de gain. Aucun réseau JEPA entraîné ici, aucune conclusion
+sémantique ou industrielle.
+
+## Quel mécanisme avertit le plus tôt ?
+
+Sur 100 trajectoires où une composante commune augmente dans H et disparaît
+après standardisation dans Z, voici les alertes cumulées. Seuils calibrés sur
+199 trajectoires saines, niveau nominal de 5 % pour les dix pas ensemble.
+
+| Diagnostic | Au pas 6 | Au pas 9 | Fausses alertes finales sur 100 |
+|---|---:|---:|---:|
+| Fraction d'énergie centrée | 73 | 100 | 4 |
+| SADL complet, terme supplémentaire | 39 | 100 | 7 |
+| Moments inspirés de TACM | 14 | 90 | 9 |
+| Moyenne mobile des moments | 23 | 100 | 8 |
+| Filtre markovien | 15 | 99 | 6 |
+| SIGReg sur Z | 5 | 5 | 5 |
+
+Le diagnostic simple détecte cette translation plus tôt. En revanche, quand
+on permute les correspondances H/Z, SADL complet détecte 100 cas sur 100,
+contre 7 pour sa variante excitation seule. Sur une contraction de Z, SIGReg
+détecte 100 cas et la pénalité supplémentaire SADL un seul. Ce sont des
+défauts construits, distincts d'un effondrement réel en entraînement.
+[Trajectoires](results/trajectory.csv) · [Intervalles](results/alarms.csv) · [Précocité](results/early.csv)
+
+Sur matrices décalées, après 50 mises à jour, la médiane de l'erreur de
+distance entre paires vaut 1,969 avec SIGReg + SADL, 0,320 en ajoutant
+les moments et 0,174 avec SIGReg + moments. La boucle markovienne donne
+également 0,320. Sur le défaut partiel, le terme radial fait mieux pour
+cette métrique. Aucun des huit objectifs ne quitte la matrice exactement
+nulle. [Résultats sur 20 graines](results/recovery.csv)
+
+## Ce que Lean a permis de tester
+
+La moyenne des projections au carré a une espérance connue sous isotropie.
+On retire la fluctuation autour de cette espérance. [Deux lemmes Lean](mathematical_audit/Control.lean)
+vérifient le centrage conditionnel sous une identité de moment et l'inactivité
+de la pénalité SADL lorsque l'offre suffit. Les 317 énoncés historiques ne
+couvrent qu'une partie de TACM. La réduction d'erreur reste expérimentale.
+
+Sur 2 048 lots neufs par loi, N=64, d=16, K=8, PCG64, on estime le gain
+relatif d'erreur quadratique sur l'intégrale sphérique. Les bornes basses
+bootstrap unilatérales à 98,75 % suivent le [protocole 002](protocols/002.md).
+
+| Loi | Gain estimé | Borne basse |
+|---|---:|---:|
+| Gaussienne saine | 45,4 % | 36,7 % |
+| Translation | 86,7 % | 77,7 % |
+| Échelle sur un axe | 31,1 % | 23,6 % |
+| Student à 3 degrés de liberté | 11,4 % observés | −2,1 % non interprétable |
+
+**Échec sur Student.** Le contrôle initial peut avoir une erreur quadratique
+infinie pour cette loi continue. Une version bornée conserve le centrage
+et limite ce risque. [Recalcul complexe indépendant](results/recompute.log)
+
+### Pilote exploratoire à temps CPU proche
+
+Comparaison appariée de deux implémentations NumPy, calibration distincte
+sur 999 lots, 500 essais par ligne, même générateur PCG64.
+
+| Mesure | SIGReg 16 directions | Contrôle borné 15 directions |
+|---|---:|---:|
+| Temps médian | 422 µs | 424 µs |
+| Faux positifs | 4,8 % | 5,0 % |
+| Translation détectée | 91,0 % | 98,6 % |
+| Échelle détectée | 41,2 % | 45,6 % |
+| Queues lourdes détectées | 41,6 % | 48,6 % |
+
+[Intervalles à 95 % conditionnels aux seuils](evidence/budget.log) · [Observations](results/budget.csv).
+Ces résultats ne satisfont pas à eux seuls les objectifs de 30 % de projections
+en moins ou de 10 points de puissance supplémentaire.
+
+## Tableau de bord
+
+| Hypothèse | État | Périmètre |
+|---|---|---|
+| H1 Montmory | Inconclusive | 1 600 vecteurs concordants, équivalence statistique et coût non établis |
+| H2 Géométrie | En cours | QR réduit la RMSE sur les trois lots fixes. Le contrôle centré mérite un test de gradients |
+| H3 Diagnostics | En cours | Gradients vérifiés, limites au collapse total |
+| H4 Mémoire | Inconclusive | 87 détections contre 96 sans mémoire sur un défaut d'échelle, faux positifs 8 contre 1 |
+| H5 Hybride | Inconclusive | Résultats dépendants de la métrique et du défaut |
+| H6 TPU | Non testée | Pallas interprété sur CPU uniquement |
+| H7 Sémantique | Non testée | Aucun entraînement de réseau |
+
+[Revue SADL indépendante](evidence/review.md) · [Contrôle des 710 taux et 45 RMSE](evidence/independent.md) · [Méthodes et limites](docs/methods.md).
+Le résultat publié 5/10 contre 0/10 concerne LeWM, quatre tâches et Flash.
+Nous avons vérifié le calcul de la perte et ses gradients, sans réentraîner ces modèles.
+Aucun pilot.py identifié dans les sources examinées. La prochaine étape est de
+mesurer l'erreur de gradient par seconde face à QR et SADL avant toute intégration.
