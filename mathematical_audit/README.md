@@ -37,3 +37,36 @@ Metal, Pallas tuilé, Sobol32 et fusion dropout sont des pistes distinctes.
 Le gain dropout face à sa propre version JAX ne se transpose ni à Threefry
 ni à JEPA. Diffusion et flow matching restent des pilotes applicatifs dans
 ce corpus. Aucun code historique redistribué.
+
+## Variable de contrôle et preuve
+[Couverture historique partielle des 317 énoncés](https://github.com/pascalMontmory/lean-verified-research/blob/main/docs/tacm-coverage.md)
+et [conditions de gain](https://github.com/pascalMontmory/lean-verified-research/blob/main/docs/monte-carlo-controls.md).
+Pour m moyenne du lot, E aaᵀ=I/d donne E(aᵀm)²=||m||²/d par bilinéarité.
+On retire N b ((aᵀm)²−||m||²/d), b=Σw t²φ². Ce coefficient vient de
+2(1−cos(t aᵀm))≈t²(aᵀm)² pour une gaussienne translatée. Le centrage
+reste exact pour tout coefficient fixé conditionnellement au lot, y compris
+après division de b par max(1,||m||²). La correction ainsi bornée a une
+valeur absolue au plus Nb, car les deux termes sont entre 0 et ||m||².
+Le score corrigé peut être négatif. Aucune preuve de positivité ou de gain.
+Sur Student t3 continu, conditionner toutes les entrées sauf une laisse un
+polynôme quadratique dont le terme dominant est presque sûrement non nul
+pour des directions sphériques iid en dimension >1. Son carré a une intégrale
+infinie (densité asymptotique en |x|⁻⁴), même après ajout de SIGReg borné.
+Les simulations flottantes finies ne révèlent pas nécessairement cette divergence.
+
+[Control.lean](Control.lean) vérifie la somme pondérée finie sous l'identité de
+moment supposée et l'inactivité de S pour 0≤q≤k et ε positif. Il ne prouve
+ni l'isotropie du PRNG, ni le calcul des capacités, ni le modèle continu.
+Vérifié avec Lean 4.8.0, mathlib b5eba595428809e96f3ed113bc7ba776c5f801ac,
+via `lake env lean /chemin/vers/Control.lean` dans ce projet mathlib compilé.
+Voir [axiomes](../evidence/lean.log).
+
+## Mémoire
+À lot fixé, P(i,j)=0,35 δᵢⱼ+0,65 pⱼ. Pour p strictement positif, chaîne
+irréductible apériodique, π=p car πP=0,35π+0,65p. Par récurrence,
+TV après t transitions ≤0,35ᵗ (sous 1% dès 5). Pour toute observable fixe
+non constante à stationnarité, corrélation au retard t égale à 0,35ᵗ.
+ESS asymptotique ≈0,4815 K. L'initialisation utilise p. Le poids
+1/(d P(i,j)) ramène conditionnellement à la moyenne des axes par sommation.
+Cette cible diffère de la sphère. Le bandit et le filtre temporel changent
+de loi avec les observations, cet argument stationnaire ne s'y applique pas.

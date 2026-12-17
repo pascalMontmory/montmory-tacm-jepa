@@ -1,0 +1,12 @@
+null 0 24 ConfidenceInterval(low=np.float64(0.03246520694135317), high=np.float64(0.07042719683589006))
+null 1 25 ConfidenceInterval(low=np.float64(0.034093745243849435), high=np.float64(0.0727681611715476))
+paired discordant 8 9
+offset 0 455 ConfidenceInterval(low=np.float64(0.8816905887106666), high=np.float64(0.9320574521108606))
+offset 1 493 ConfidenceInterval(low=np.float64(0.9713869308622147), high=np.float64(0.9932022102091564))
+paired discordant 2 40
+scale 0 206 ConfidenceInterval(low=np.float64(0.369688475931219), high=np.float64(0.4556534079900142))
+scale 1 228 ConfidenceInterval(low=np.float64(0.4128448175817547), high=np.float64(0.4998261243788619))
+paired discordant 29 51
+heavy 0 208 ConfidenceInterval(low=np.float64(0.3735974667931463), high=np.float64(0.4596834224043944))
+heavy 1 243 ConfidenceInterval(low=np.float64(0.44246499311299553), high=np.float64(0.5297484884199279))
+paired discordant 21 56

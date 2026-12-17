@@ -1,0 +1,5 @@
+Python 3.11.2
+cc (Debian 12.2.0-14+deb12u1) 12.2.0
+Linux x86_64
+Model name:                              AMD EPYC-Milan Processor
+OMP_NUM_THREADS=1 MKL_NUM_THREADS=1 OPENBLAS_NUM_THREADS=1
