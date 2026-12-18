@@ -2,6 +2,22 @@
 
 [French report and tables](README.md) · [Methods](docs/methods.md) · [Sources](literature/) · [Protocols](protocols/)
 
+## AB-10 through AB-15 · What can an auditor verify?
+
+**Two encoders can have identical response distributions under relative commands while their optimal future prediction accuracies are 90% and 50%.** This is a synthetic counterexample with fixed encoders. No trained JEPA model was evaluated.
+
+| Study | Finding and scope |
+|---|---|
+| [AB-10 and AB-11](experiments/world_ab10/) | Abstention alone fails outside calibration. Repeating a context can change detection. |
+| [AB-12](mathematical_audit/passive/) | With 512 passive observations, 2²⁴ uniform contexts and at most 5% false alarms for each useful rule, defect detection cannot exceed 5.2496%. |
+| [AB-13](mathematical_audit/active/) | In the paired model, 256 pairs yield 94.10% detection under a 20% conditional drift cap. |
+| [AB-14](mathematical_audit/semantic/) | A reset with a stable key or delayed labels can distinguish the two encoders. |
+| [AB-15](mathematical_audit/sequential/) | Stopping when the verdict is certain preserves every decision. The 17-label test needs 14.36 labels on average for the useful code and 12.30 for the masked code. |
+
+[Lean compilation of 15 files](evidence/lean-ab15/audit.json) · [Adaptive sampling](mathematical_audit/paired_audit/2026-12-18-tickets/) · [Separately checked collision extension](mathematical_audit/paired_audit/2026-12-18-collisions/)
+
+Lean checks the formal statements. Python checks the numerical tables separately. Budgets and assumptions vary across studies.
+
 ## AB-04 through AB-09 · When can we trust an alarm?
 
 **The trace-free cubic diagnostic detected 87.89% of batches missing the target signal. It also flagged 87.65% of informative batches when the task required four factors.** These audits use fixed synthetic representations and future labels. An alarm alone cannot justify changing an encoder.

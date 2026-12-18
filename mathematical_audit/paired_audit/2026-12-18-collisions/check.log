@@ -1,0 +1,33 @@
+256 binary encoders; missed by same-background pairs: 14 example: ((0, 0, 0, 1, 1, 1, 1, 0), 2, 6)
+E3r E,C,same,accuracy: 0 0 0 9/10
+E4 E,C,same,accuracy: 4 4 0 1/2
+eps,k,miss: 1/2 0 1
+eps,k,miss: 1/2 1 7/8
+eps,k,miss: 1/2 2 91/120
+eps,k,miss: 1/2 3 13/20
+eps,k,miss: 1/2 4 11/20
+eps,k,miss: 1/2 5 11/24
+eps,k,miss: 1/2 6 3/8
+eps,k,miss: 1/2 7 3/10
+eps,k,miss: 1/2 8 7/30
+eps,k,miss: 1/2 9 7/40
+eps,k,miss: 1/2 10 1/8
+eps,k,miss: 1/2 11 1/12
+eps,k,miss: 1/2 12 1/20
+eps,k,miss: 1/2 13 0
+first <= 5%: 12
+eps,k,miss: 1 0 1
+eps,k,miss: 1 1 3/4
+eps,k,miss: 1 2 11/20
+eps,k,miss: 1 3 11/28
+eps,k,miss: 1 4 99/364
+eps,k,miss: 1 5 33/182
+eps,k,miss: 1 6 3/26
+eps,k,miss: 1 7 9/130
+eps,k,miss: 1 8 1/26
+eps,k,miss: 1 9 1/52
+eps,k,miss: 1 10 3/364
+eps,k,miss: 1 11 1/364
+eps,k,miss: 1 12 1/1820
+eps,k,miss: 1 13 0
+first <= 5%: 8

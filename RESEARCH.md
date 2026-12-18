@@ -123,3 +123,23 @@ Même loi des deux réponses relatives, précisions optimales de 90 % et 50 %.
 Erreur minimax exacte de 20 points sur ces deux cas. Un reset à clé stable
 ou des cibles différées changent ce qui est identifiable. Vérifier ensuite
 la sensibilité à une clé instable et au choix de la tâche.
+
+## 2026-12-18 · Collisions et tirage adaptatif
+
+[Veille, preuve Lean et calcul exact](mathematical_audit/paired_audit/2026-12-18-collisions/README.md).
+Annonce du 13 non authentifiée. Sur banque fixe à classes propres connues,
+le minimum d'erreurs de lecture minore le nombre de collisions entre classes.
+À fond fixé, 14 encodeurs sur 256 cachent une erreur. Sur E4, le risque de
+manquer les quatre collisions sur seize paires atteint au plus 5 % après
+8 tirages uniformes ou 12 sous politique hostile à ε=1/2. E3r reste injectif.
+Rejeu avec `bash mathematical_audit/paired_audit/2026-12-18-collisions/replay.sh`.
+Suite proposée pour les codes continus, réfuter le comptage naïf des voisins
+puis formaliser la couverture des paires proches sous marge et contrainte
+de Lipschitz. Garder la comparaison des gradients par seconde contre QR et SIGReg.
+
+## 2026-12-18 · AB-15, arrêt anticipé
+
+[Preuve et contrôles](mathematical_audit/sequential/README.md).
+L'arrêt certain conserve le verdict sur chaque chemin. La règle accélérée
+à 8 observations dépasse 5 % de fausses alertes dès 89 % d'accords sous U.
+L'économie d'étiquettes ne mesure pas un gain de temps d'entraînement.

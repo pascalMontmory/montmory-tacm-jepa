@@ -2,6 +2,22 @@
 
 [English](README.en.md) · [Audit mathématique](mathematical_audit/) · [Littérature](literature/) · [Protocoles](protocols/) · [Données](results/) · [Reproduction](README.en.md#reproduce)
 
+## AB-10 à AB-15 · Que peut vérifier un auditeur ?
+
+**Deux encodeurs peuvent répondre de façon statistiquement indiscernable aux commandes tout en permettant de prédire une cible future avec 90 % et 50 % de précision.** Ce contre-exemple porte sur un monde synthétique à commandes relatives. Aucun modèle JEPA appris n'est évalué ici.
+
+| Étude | Résultat et condition |
+|---|---|
+| [AB-10 et AB-11](experiments/world_ab10/) | L'abstention ne suffit pas hors calibration. Répéter un contexte change la détection. |
+| [AB-12](mathematical_audit/passive/) | Avec 512 observations passives, 2²⁴ contextes uniformes et 5 % de fausses alertes au maximum pour chaque règle utile, la détection du défaut est plafonnée à 5,2496 %. |
+| [AB-13](mathematical_audit/active/) | Dans le modèle apparié, 256 paires donnent 94,10 % de détection sous un plafond conditionnel de dérive de 20 %. |
+| [AB-14](mathematical_audit/semantic/) | Une remise à zéro à clé stable ou des cibles différées lèvent l'ambiguïté entre les deux encodeurs. |
+| [AB-15](mathematical_audit/sequential/) | L'arrêt certain conserve chaque verdict. Sur 17 étiquettes possibles, il en utilise en moyenne 14,36 pour le code utile et 12,30 pour le code masqué. |
+
+[Compilation Lean de 15 fichiers](evidence/lean-ab15/audit.json) · [Audit adaptatif par tickets](mathematical_audit/paired_audit/2026-12-18-tickets/) · [Extension sur les collisions, vérifiée séparément](mathematical_audit/paired_audit/2026-12-18-collisions/)
+
+Les preuves portent sur les énoncés formalisés. Les tables numériques sont vérifiées séparément en Python. Les budgets et hypothèses varient entre études.
+
 ## AB-04 à AB-09 · Quand une alerte est-elle fiable ?
 
 **Le diagnostic cubique détecte 87,89 % des lots dépourvus du signal recherché. Il signale aussi à tort 87,65 % des lots où quatre facteurs portent ce signal.** Les tests utilisent des représentations synthétiques fixes et des étiquettes futures. Une alerte seule ne justifie donc pas de corriger un encodeur.
