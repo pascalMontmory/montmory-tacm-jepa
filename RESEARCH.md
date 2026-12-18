@@ -143,3 +143,11 @@ de Lipschitz. Garder la comparaison des gradients par seconde contre QR et SIGRe
 L'arrêt certain conserve le verdict sur chaque chemin. La règle accélérée
 à 8 observations dépasse 5 % de fausses alertes dès 89 % d'accords sous U.
 L'économie d'étiquettes ne mesure pas un gain de temps d'entraînement.
+
+## 2026-12-18 · AB-16, petit JEPA temporel
+
+[Modèle, poids et contrôles](experiments/world_ab16/README.md).
+Sur dix graines, la pénalité C₁ seule égale le contraste C₁−C₂ sur B.
+Les deux variantes dégradent la lecture de A face à SIGReg. Aucun avantage
+spécifique établi. Étudier la préservation simultanée de A et B avant
+d'augmenter la taille du modèle.
