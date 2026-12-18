@@ -77,3 +77,32 @@ défaut étayé sous hypothèses, indéterminé) et un contrôle adaptatif de l'
 avec échantillons indépendants ou correction de multiplicité. Comparer à une
 sonde non linéaire et au noyau harmonique d'ordre 4. Réserver les graines
 déjà utilisées des blocs 88 à 90 × 100000. Ne pas extrapoler à JEPA entraîné.
+
+## 2026-12-18 · AB-10 et AB-11, abstention et contextes répétés
+[Rapport](experiments/world_ab10/README.md). Hors famille, l'abstention
+n'empêche pas 895 faux défauts sur 1024 lots P5 avec H4 fixe. En contexte
+caché stable, pour 512 étiquettes et une contrainte uniforme sur les clés,
+plafond passif 5,2506 % et détection appariée 95,43 % sous le nul.
+Rejeu depuis experiments/world_ab10 via python3 check10.py puis python3 refine.py.
+Prochaine étape : comparer sous dérive partielle de f et bruit corrélé.
+Distinguer risque d'erreur, abstention et coût réel pour répéter un contexte.
+Tester les conditions d'identifiabilité et transférer vers un petit environnement
+contrôlé avant toute prétention sur JEPA. Ne pas réutiliser 9100000–9399999.
+
+## 2026-12-18 · Politique adaptative par tickets
+
+[Veille, preuve et sortie brute](mathematical_audit/paired_audit/2026-12-18-tickets/README.md).
+Identifiant de l'annonce du 13 retrouvé par copie indirecte, original X inaccessible.
+Lean vérifie la borne sans remise pour un score arbitraire réduit modulo la taille du reste, avec mélange rationnel. Un choix périmé laisse seulement 1/2 de masse dans le cas hostile. Les 14 300 lois valides passent.
+Rejouer avec `bash mathematical_audit/paired_audit/2026-12-18-tickets/replay.sh`.
+Suite proposée pour l'audit sémantique : chercher deux codes de même réponse physique aux commandes opposées sur chaque fond mais d'utilité différente pour la cible future, avec témoins E3r/E4. Séparer défaut physique et perte d'information avant d'interpréter B. Puis reprendre les gradients par seconde contre QR et SIGReg.
+
+## 2026-12-18 · AB-12, borne passive générale en Lean
+[Preuve et limites](mathematical_audit/passive/README.md). Pour une règle de
+verdict aléatoire sous plafond uniforme α, le risque sous le nul est au plus
+α + 0,32 C(n,2)/M. Le modèle autorise l'observation du signe S indépendant.
+Plafond 5,24951171875 % à 512 épisodes et M=2²⁴. Coefficient atteint à n=2.
+Ne pas invoquer ce résultat pour des contextes choisis activement.
+[Contrôle complet](evidence/lean-20261218/audit.json), 63 noms distincts.
+Piste suivante : formaliser l'avantage actif sous dérive de la règle et
+corrélation des bruits. Tester l'identifiabilité avant toute extrapolation.
