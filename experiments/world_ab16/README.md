@@ -54,7 +54,7 @@ Depuis la racine dans l'environnement CPU de requirements.txt, dans une copie
 si l'on souhaite préserver les mesures de temps originales, exécuter
 
 ```bash
-export PYTHONPATH=. OMP_NUM_THREADS=1 MKL_NUM_THREADS=1 OPENBLAS_NUM_THREADS=1
+export PYTHONDONTWRITEBYTECODE=1 PYTHONPATH=. OMP_NUM_THREADS=1 MKL_NUM_THREADS=1 OPENBLAS_NUM_THREADS=1
 bash fetch.sh
 python experiments/world_ab16/check.py
 python experiments/world_ab16/run.py

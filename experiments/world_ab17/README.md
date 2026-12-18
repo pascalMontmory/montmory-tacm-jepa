@@ -77,7 +77,7 @@ Les zéros des colonnes state et observed pour SIGReg et SADL indiquent
 un contrôle absent. Les poids fixes consignent C₁ dans state par convention.
 
 ```bash
-export PYTHONPATH=. OMP_NUM_THREADS=1 MKL_NUM_THREADS=1 OPENBLAS_NUM_THREADS=1
+export PYTHONDONTWRITEBYTECODE=1 PYTHONPATH=. OMP_NUM_THREADS=1 MKL_NUM_THREADS=1 OPENBLAS_NUM_THREADS=1
 bash fetch.sh
 python experiments/world_ab17/run.py
 python experiments/world_ab17/check.py

@@ -2,6 +2,15 @@
 
 [English](README.en.md) · [Audit mathématique](mathematical_audit/) · [Littérature](literature/) · [Protocoles](protocols/) · [Données](results/) · [Reproduction](README.en.md#reproduce)
 
+## AB-16 et AB-17 · Un petit JEPA apprend-il les deux facteurs ?
+
+**Aucune des huit méthodes d'AB-17 n'atteint simultanément 98 % sur A courant et 90 % sur B futur.** Les résultats concernent des sondes linéaires sur un monde synthétique et des modèles entraînés sur CPU.
+
+- [AB-16 · 50 entraînements](experiments/world_ab16/) — Le contraste à deux pas atteint 90,06 % sur B, à égalité avec la pénalité à un pas. Les deux dégradent la lecture de A face à SIGReg.
+- [AB-17 · 96 entraînements](experiments/world_ab17/) — Le contrôle à mémoire exponentielle atteint 97,31 % sur A et 83,45 % sur B. Son avantage face au contrôle instantané reste incertain.
+
+Les deux campagnes utilisent des graines distinctes. Les dossiers incluent poids, traces et scripts de vérification. Les résultats d'apprentissage sont expérimentaux.
+
 ## AB-10 à AB-15 · Que peut vérifier un auditeur ?
 
 **Deux encodeurs peuvent répondre de façon statistiquement indiscernable aux commandes tout en permettant de prédire une cible future avec 90 % et 50 % de précision.** Ce contre-exemple porte sur un monde synthétique à commandes relatives. Aucun modèle JEPA appris n'est évalué ici.

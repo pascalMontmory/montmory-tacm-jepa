@@ -2,6 +2,15 @@
 
 [French report and tables](README.md) · [Methods](docs/methods.md) · [Sources](literature/) · [Protocols](protocols/)
 
+## AB-16 and AB-17 · Does a small JEPA learn both factors?
+
+**None of the eight AB-17 methods reached both 98% on current A and 90% on future B.** These CPU experiments use linear probes on trained models in a synthetic world.
+
+- [AB-16 · 50 runs](experiments/world_ab16/) — Two-step contrast matched the one-step penalty at 90.06% on B. Both reduced A accuracy relative to SIGReg.
+- [AB-17 · 96 runs](experiments/world_ab17/) — Exponential smoothing reached 97.31% on A and 83.45% on B. Its advantage over instantaneous feedback remains uncertain.
+
+Each study uses different seeds. Checkpoints, traces and verification scripts are included. The training results are empirical.
+
 ## AB-10 through AB-15 · What can an auditor verify?
 
 **Two encoders can have identical response distributions under relative commands while their optimal future prediction accuracies are 90% and 50%.** This is a synthetic counterexample with fixed encoders. No trained JEPA model was evaluated.
