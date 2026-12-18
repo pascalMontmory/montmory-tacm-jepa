@@ -1,0 +1,3 @@
+'LatentSignal.product_kernel' depends on axioms: [propext, Quot.sound, Classical.choice]
+'LatentSignal.common_factor' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LatentSignal.finite_attenuation' depends on axioms: [propext, Classical.choice, Quot.sound]
