@@ -1,0 +1,3 @@
+cell failures, background violation [(0, False), (0, False), (0, False), (0, True), (4, False), (2, False)]
+mutation 4 failed cells, 1 bad block, uniform miss 1/2 vs clipped B=2 bound 0
+46080 nodes including zero weights, 80640 bounds, no mismatch

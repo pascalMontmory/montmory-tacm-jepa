@@ -2,6 +2,19 @@
 
 [French report and tables](README.md) · [Methods](docs/methods.md) · [Sources](literature/) · [Protocols](protocols/)
 
+## AB-04 through AB-09 · When can we trust an alarm?
+
+**The trace-free cubic diagnostic detected 87.89% of batches missing the target signal. It also flagged 87.65% of informative batches when the task required four factors.** These audits use fixed synthetic representations and future labels. An alarm alone cannot justify changing an encoder.
+
+| Validation | Deficient batches detected out of 2,048 | Comparator on the same batches |
+|---|---:|---:|
+| [AB-07 · Noise and rotation](experiments/world_ab04/) | 1,015 with two moments | 392 with the best tested comparator |
+| [AB-09 · Parity](experiments/world_ab08/) | 1,800 with the trace-free cubic | 1,227 with the raw cubic |
+
+Compare within rows. AB-07 used 128 examples per batch and AB-09 used 256, with different codes and thresholds.
+
+[AB-07 review](experiments/world_ab04/review07.md) · [AB-09 review](experiments/world_ab08/review.md) · [Lean parity proofs](experiments/world_ab08/Parity.lean) · [Block audit](mathematical_audit/paired_audit/2026-12-18-blocs/)
+
 ## Delayed task in the AB world · 18 December 2026
 
 Across 256 paired runs, the A-only encoder had lower one-step prediction error than the joint E3 code (0.0374 versus 0.2322), yet scored 49.91% versus 89.88% on the delayed task. Adding SIGReg reversed the ranking for E3 but left another invertible encoding behind A alone.

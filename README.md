@@ -2,6 +2,19 @@
 
 [English](README.en.md) · [Audit mathématique](mathematical_audit/) · [Littérature](literature/) · [Protocoles](protocols/) · [Données](results/) · [Reproduction](README.en.md#reproduce)
 
+## AB-04 à AB-09 · Quand une alerte est-elle fiable ?
+
+**Le diagnostic cubique détecte 87,89 % des lots dépourvus du signal recherché. Il signale aussi à tort 87,65 % des lots où quatre facteurs portent ce signal.** Les tests utilisent des représentations synthétiques fixes et des étiquettes futures. Une alerte seule ne justifie donc pas de corriger un encodeur.
+
+| Validation | Lots défaillants détectés sur 2 048 | Comparateur sur les mêmes lots |
+|---|---:|---:|
+| [AB-07 · Bruit et rotation](experiments/world_ab04/) | 1 015 avec deux moments | 392 avec le meilleur comparateur testé |
+| [AB-09 · Parité](experiments/world_ab08/) | 1 800 avec le cubique sans trace | 1 227 avec le cubique brut |
+
+Les lots contiennent 128 exemples pour AB-07 et 256 pour AB-09. Les codes et les seuils diffèrent entre campagnes. Les gains se lisent sur chaque ligne.
+
+[Revue AB-07](experiments/world_ab04/review07.md) · [Revue AB-09](experiments/world_ab08/review.md) · [Preuves Lean sur la parité](experiments/world_ab08/Parity.lean) · [Audit par blocs](mathematical_audit/paired_audit/2026-12-18-blocs/) · [Journal de recherche](RESEARCH.md)
+
 ## Monde AB · 18 décembre 2026
 
 **Le code qui prédit le mieux le pas suivant peut perdre une information utile deux pas plus tard.** Sur 256 répétitions, le code A seul obtient une erreur de prédiction de 0,0374 et réussit la tâche future dans 49,91 % des cas. Le code E3 qui conserve A et B atteint 89,88 % malgré une erreur de 0,2322. Ajouter SIGReg inverse ce classement pour E3, mais pas pour un autre codage injectif des mêmes variables.

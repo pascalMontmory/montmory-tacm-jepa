@@ -9,3 +9,7 @@ protocole de test réalisable. Relecture contradictoire à effectuer.
 ## 18 décembre 2026 · Sans remise
 
 [Count.lean et contrôles](2026-12-18-sans-remise/README.md). counts, limit, cutoff et product_bound compilés avec propext, Quot.sound et Classical.choice. Produit atteint au pire dans 3 072 cas exacts. La marge seule laisse passer un gain dépendant du fond. Suite : audit de blocs complets, application à un minorant B et contrôle de la politique réalisée. Relecture indépendante encore ouverte.
+
+## 18 décembre 2026 · Minorant et blocs
+
+[Rejeu vérifié](2026-12-18-blocs/README.md). compare_budget, lower_bound et from_cells compilés avec propext, Classical.choice et Quot.sound. Quatre erreurs concentrées réfutent le comptage naïf. 80 640 contrôles exacts passent avec le bon minorant. Prochaine obligation : prouver Policy pour le mélange par tickets au-delà des six blocs énumérés. Relecture indépendante ouverte.
