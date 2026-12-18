@@ -1,0 +1,3 @@
+'ABAudit.wrongSignal' depends on axioms: [propext]
+'ABAudit.wrongDefect' depends on axioms: [propext]
+'ABAudit.errorBudget' depends on axioms: [propext, Quot.sound, Classical.choice]
