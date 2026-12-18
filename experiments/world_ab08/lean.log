@@ -1,0 +1,4 @@
+'ABParity.first_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ABParity.second_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ABParity.third' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ABParity.fourth_obstruction' depends on axioms: [propext, Classical.choice, Quot.sound]
