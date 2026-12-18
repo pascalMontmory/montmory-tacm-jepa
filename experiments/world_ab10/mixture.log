@@ -1,0 +1,2 @@
+'PassiveAB.fresh' depends on axioms: [propext, Quot.sound, Classical.choice]
+'PassiveAB.mixture' depends on axioms: [propext, Quot.sound, Classical.choice]
