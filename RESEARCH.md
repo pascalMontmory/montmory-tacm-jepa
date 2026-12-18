@@ -151,3 +151,11 @@ Sur dix graines, la pénalité C₁ seule égale le contraste C₁−C₂ sur B.
 Les deux variantes dégradent la lecture de A face à SIGReg. Aucun avantage
 spécifique établi. Étudier la préservation simultanée de A et B avant
 d'augmenter la taille du modèle.
+
+## 2026-12-18 · AB-17, contrôle de la persistance
+
+[Rapport et données](experiments/world_ab17/README.md). Aucune des huit
+variantes du petit JEPA ne passe les deux seuils sur douze graines.
+La mémoire n'établit pas de gain face à la réaction instantanée.
+Une mesure globale masque des écarts entre bits. Étudier une contrainte
+par direction et mesurer les quatre lectures indépendamment.
