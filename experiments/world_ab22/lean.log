@@ -1,0 +1,4 @@
+'TimedBudget.exact_budget' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TimedBudget.pilot' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TimedBudget.reduction' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TimedBudget.even' does not depend on any axioms
