@@ -1,0 +1,5 @@
+8-step paths: 256/256 equal latent masses and exactly balanced masked labels
+0.5 MSE gap 0.19208 accuracies [0.9007, 0.9007, 0.90069]
+0.1 MSE gap 0.00950891089108911 accuracies [0.9007, 0.9007, 0.77208]
+0.01 MSE gap 9.603039696030397e-05 accuracies [0.9007, 0.77311, 0.5308]
+0.001 MSE gap 9.603990396009607e-07 accuracies [0.9007, 0.5308, 0.50272]

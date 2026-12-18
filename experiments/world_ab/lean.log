@@ -1,0 +1,7 @@
+'WorldAB.gap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WorldAB.small_gap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WorldAB.collision' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WorldAB.injective' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WorldAB.hidden_path' depends on axioms: [Quot.sound]
+'WorldAB.cell_signal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WorldAB.signal_cases' depends on axioms: [propext, Classical.choice, Quot.sound]

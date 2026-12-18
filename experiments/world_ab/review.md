@@ -1,0 +1,12 @@
+# AB-01 · revue contradictoire du 18 décembre 2026
+
+**Contrôle indépendant.** Relecture de `protocol.md`, `run.py` et `exact.py`. Avec la bibliothèque standard, j’ai recompté les 1 935 lignes, vérifié les clés de graines, les pertes augmentées et recalculé les 88 estimations du résumé, seuils compris. Concordance à 10⁻¹¹ près. Les tirages et intervalles bootstrap n’ont pas été régénérés. En population, soustraire de 1 la variance moyenne des prédictions conditionnelles donne les six MSE de l’énumération. Pour E3 et E3r, la part prédictible est respectivement 4/5 et 1/5 de 0,98².
+
+**Masque E4.** Inverser simultanément les trajectoires entières de A₂ et B₁ préserve leur loi, toutes les observations E4 et inverse Y. Même avec A₂ variable, aucun historique de E4 seul ne prédit le signe de Y au-delà du hasard. Distinguer les lois de E4 et E3u est une autre question. L’autocorrélation de la seconde coordonnée à deux pas vaut 0,98² × 0,8 = 0,76832 pour E4 contre 0,8 pour E3u. Avec A₂ constant et uniforme par épisode, les deux lois observées deviennent identiques sur tout horizon, par symétrie globale de B₁. Un oracle, une étiquette dans le même épisode ou l’accès au masque peuvent briser cette symétrie.
+
+**Limites de la comparaison.**
+
+* E3 conserve Y aussi bien que E3r pour une sonde par table. La précision de 50 % sur E3 concerne les moindres carrés seuillés à zéro. Une sonde affine prédisant +1 si la première coordonnée dépasse 2/√5 obtient 70 % en population, car elle retrouve trois des quatre signes de B₁ puis subit 10 % de retournements.
+* L’alarme temporelle rejette 256/256 lots E3 pourtant informatifs, contre 50/256 lots E4. La calibration E3u ne garantit pas 5 % sur tous les codes utiles. Les ex æquo à zéro rendent plusieurs seuils conservateurs. Le pont SADL est nul partout avec H = Z. Cette configuration ne teste pas un écart encodeur-projecteur.
+* Le score signé mobilise des étiquettes, le bit courant et une intervention ciblée. Dans ces données, la sonde par table retrouve déjà parfaitement B₁ courant sur les codes utiles. Comparer à une simple sonde supervisée sans intervention avant de conclure à son apport.
+* Les tables occupent quatre ou seize cases. L’optimum analytique sépare leur coût d’estimation de celui du codage. L’inversion du classement par SIGReg dépend du poids et du lot, puisque la statistique contient le facteur N. Aucun gain d’entraînement JEPA ne peut en être déduit.
