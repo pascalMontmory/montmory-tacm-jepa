@@ -115,3 +115,11 @@ du nul 94,10 %, fausse alerte ≤ 4,80 %. Avec des contraintes marginales
 seules, le risque peut atteindre 40 %. À 30 % de dérive, un témoin à
 orientation renouvelée reproduit le nul. Prochaine question : une réponse
 physique stable suffit-elle à identifier l'information utile à la tâche ?
+
+## 2026-12-18 · AB-14, action et information future
+
+[Preuve, tables et limites](mathematical_audit/semantic/README.md).
+Même loi des deux réponses relatives, précisions optimales de 90 % et 50 %.
+Erreur minimax exacte de 20 points sur ces deux cas. Un reset à clé stable
+ou des cibles différées changent ce qui est identifiable. Vérifier ensuite
+la sensibilité à une clé instable et au choix de la tâche.
