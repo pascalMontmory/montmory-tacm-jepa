@@ -2,6 +2,16 @@
 
 [English](README.en.md) · [Audit mathématique](mathematical_audit/) · [Littérature](literature/) · [Protocoles](protocols/) · [Données](results/) · [Reproduction](README.en.md#reproduce)
 
+## AB-20 à AB-22 · Quelles cibles acquérir et quand ?
+
+Sur un petit JEPA, 512 contextes sont réservés au test à chaque graine. Les politiques reçoivent au plus 64 cibles futures. Le bit utile reste visible en entrée.
+
+- [AB-20](experiments/world_ab20/) — En sélection active, la supervision simple atteint 85,58 % contre 83,38 % pour le seuil Anchor.
+- [AB-21](experiments/world_ab21/) — Réserver 16 cibles au diagnostic donne 82,38 %, contre 84,87 % pour l'apprentissage direct sur les 64.
+- [AB-22](experiments/world_ab22/) — Étaler les mêmes cibles uniformes apporte 1,29 point en moyenne. L'effet du calendrier reste incertain. La sélection active au départ utilise une tête non entraînée.
+
+Les graines changent entre campagnes. Lean vérifie [la précision attendue](experiments/world_ab20/Transfer.lean), [l'alignement](experiments/world_ab21/Alignment.lean) et [le budget](experiments/world_ab22/Budget.lean). [Extension sur les paires disjointes](mathematical_audit/paired_audit/2026-12-18-appariement/). Les scores proviennent des expériences CPU.
+
 ## AB-18 et AB-19 · Quatre directions et quelques cibles futures
 
 - [AB-18 · 96 entraînements](experiments/world_ab18/) — Les deux méthodes à deux délais atteignent 100 % sur A et 89,94 % sur B. La supériorité du contrôle spectral reste incertaine.

@@ -1,0 +1,9 @@
+observed 1.5 true 2.5 score at endpoints -1.0 1.5
+observed 1 true 2.0 score at endpoints -1.0 1.0
+shared positive: 2 edges, 1 violation
+gap in half-units (0, 4, 2, 2)
+gap in half-units (2, 2, 0, 4)
+gap in half-units (2, 2, 4, 0)
+gap in half-units (4, 0, 2, 2)
+50625 [((0, 0), 270), ((0, 1), 1608), ((0, 2), 2658), ((1, 1), 3792), ((1, 2), 20832), ((2, 2), 21465)]
+certified vs minimum over perturbations [((0, 0), 52), ((0, 1), 4), ((1, 1), 304), ((2, 2), 265)]

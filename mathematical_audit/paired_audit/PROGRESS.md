@@ -30,3 +30,12 @@ et Quot.sound. Sur 4 096 banques, 4 048 surestimations par comptage brut,
 aucun désaccord des minima. La proximité ne garantit aucune erreur de signe.
 Prochaine obligation, dériver B d'un ensemble de paires disjointes avec
 incertitude certifiée sur les distances. Relecture indépendante ouverte.
+
+## 18 décembre 2026 · Couplage robuste
+
+[Rejeu et veille](2026-12-18-appariement/README.md). sound_edges,
+matching_floor, observable_bound et hidden_conflict compilés avec propext,
+Classical.choice et Quot.sound. Le couplage donne B sous incertitude bornée.
+Quatre banques sur 625 imposent une violation sans arête certaine.
+Formaliser un tirage sur triplets disjoints qui détecte ce cas et séparer
+son coût du tirage par paires. Relecture indépendante ouverte.

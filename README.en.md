@@ -2,6 +2,16 @@
 
 [French report and tables](README.md) · [Methods](docs/methods.md) · [Sources](literature/) · [Protocols](protocols/)
 
+## AB-20 through AB-22 · Which labels to acquire and when?
+
+A small JEPA is evaluated on 512 held-out contexts per seed. Policies acquire at most 64 delayed labels. The useful bit remains visible in the input.
+
+- [AB-20](experiments/world_ab20/) — With active sampling, plain supervision reached 85.58% versus 83.38% for the Anchor threshold.
+- [AB-21](experiments/world_ab21/) — Reserving 16 labels for diagnosis yielded 82.38% versus 84.87% for training directly on all 64.
+- [AB-22](experiments/world_ab22/) — Spacing identical uniform labels improved the sample mean by 1.29 points. Timing effects remain uncertain. Upfront active selection uses an untrained head.
+
+Seeds differ between studies. Lean checks [expected accuracy](experiments/world_ab20/Transfer.lean), [alignment](experiments/world_ab21/Alignment.lean) and [the budget](experiments/world_ab22/Budget.lean). [Disjoint pair extension](mathematical_audit/paired_audit/2026-12-18-appariement/). Scores come from CPU experiments.
+
 ## AB-18 and AB-19 · Four directions and a few delayed labels
 
 - [AB-18 · 96 runs](experiments/world_ab18/) — Both two-lag methods achieved 100% on A and 89.94% on B. The advantage of spectral control remains uncertain.

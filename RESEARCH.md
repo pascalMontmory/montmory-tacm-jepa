@@ -191,3 +191,24 @@ Le gain de sélection face au hasard reste incertain. Le rejeu à exemples
 fixés défavorise le seuil Anchor v0 pour les deux sources. Conserver la
 perte simple comme référence. Une piste à tester est une banque séparée
 pour le diagnostic, sans arrêt sur les exemples réutilisés pour apprendre.
+
+## 2026-12-18 · Couplage avec codes incertains
+
+[Preuve, veille et données](mathematical_audit/paired_audit/2026-12-18-appariement/README.md).
+Annonce du 13 non authentifiée. Sous rayons simultanément valides, Lean
+certifie une violation de marge distincte par paire disjointe dont la borne
+supérieure de distance est strictement sous deux marges. Le risque sans remise
+porte sur les arêtes observables. Aucun dépassement sur 50 625 configurations.
+Dans 4 banques sur 625, aucune paire certifiée mais une violation inévitable.
+Rejeu avec `bash mathematical_audit/paired_audit/2026-12-18-appariement/replay.sh`.
+Suite proposée, certifier des triplets disjoints et compter les blocs testés,
+puis calibrer rayons et marge indépendamment avant les quatre lectures AB.
+Garder les gradients par seconde contre QR et SIGReg au programme.
+
+## 2026-12-18 · AB-21 et AB-22
+
+[AB-21](experiments/world_ab21/) ne montre pas de gain du diagnostic
+séparé à budget égal. Dans [AB-22](experiments/world_ab22/), l'interaction
+calendrier × sélection atteint +6,24 points, IC simultané [−0,10 ; +12,57].
+Le classement actif initial utilise une tête aléatoire. Comparer les dates
+après une phase supervisée commune et dissocier choix et accès aux cibles.
