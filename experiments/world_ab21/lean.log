@@ -1,0 +1,4 @@
+'AnchorAlignment.improvement_numerator' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AnchorAlignment.weak_improvement' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AnchorAlignment.strict_improvement' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AnchorAlignment.still_negative' depends on axioms: [propext, Classical.choice, Quot.sound]
