@@ -106,3 +106,12 @@ Ne pas invoquer ce résultat pour des contextes choisis activement.
 [Contrôle complet](evidence/lean-20261218/audit.json), 63 noms distincts.
 Piste suivante : formaliser l'avantage actif sous dérive de la règle et
 corrélation des bruits. Tester l'identifiabilité avant toute extrapolation.
+
+## 2026-12-18 · AB-13, dérive et erreurs corrélées
+
+[Calcul exact, preuve et limites](mathematical_audit/active/README.md).
+À 256 paires et sous plafond conditionnel de dérive de 20 %, détection
+du nul 94,10 %, fausse alerte ≤ 4,80 %. Avec des contraintes marginales
+seules, le risque peut atteindre 40 %. À 30 % de dérive, un témoin à
+orientation renouvelée reproduit le nul. Prochaine question : une réponse
+physique stable suffit-elle à identifier l'information utile à la tâche ?
