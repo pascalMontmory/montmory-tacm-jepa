@@ -1,0 +1,5 @@
+'PairedAudit.collision_fails' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PairedAudit.opposite_is_insufficient' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PairedAudit.adaptive_miss' depends on axioms: [propext, Quot.sound, Classical.choice]
+'PairedAudit.exploration_floor' depends on axioms: [propext, Quot.sound, Classical.choice]
+'PairedAudit.separation' depends on axioms: [propext, Classical.choice, Quot.sound]

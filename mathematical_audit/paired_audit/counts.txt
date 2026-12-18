@@ -1,0 +1,5 @@
+exploration 1 pairs 45 upper 0.0462063433620871
+exploration 1/2 pairs 70 upper 0.047123203081037776
+exploration 1/4 pairs 91 upper 0.04849861308178843
+coordinate 0 best correct 4 of 4
+coordinate 1 best correct 2 of 4
