@@ -159,3 +159,26 @@ variantes du petit JEPA ne passe les deux seuils sur douze graines.
 La mémoire n'établit pas de gain face à la réaction instantanée.
 Une mesure globale masque des écarts entre bits. Étudier une contrainte
 par direction et mesurer les quatre lectures indépendamment.
+
+## 2026-12-18 · Paires proches sans remise
+
+[Preuve, contre-exemples et veille](mathematical_audit/paired_audit/2026-12-18-proximite/README.md).
+Annonce du 13 non authentifiée. Lean établit que le minimum de violations
+de marge pour un score 1-Lipschitz égale la taille minimale d'une couverture
+des paires à distance strictement inférieure à deux marges. La borne par
+tickets s'applique après chaque histoire sûre. Ajouter B₁/8 à E4 rétablit
+la lecture parfaite du bit mais conserve quatre violations à marge 1/4.
+Rejeu avec `bash mathematical_audit/paired_audit/2026-12-18-proximite/replay.sh`.
+Suite proposée, certifier B par des paires disjointes même avec distances
+incertaines, puis fixer l'échelle sur données indépendantes avant de comparer
+les quatre lectures d'AB-17. Garder les gradients par seconde contre QR et SIGReg.
+
+## 2026-12-18 · AB-18 et AB-19
+
+[AB-18](experiments/world_ab18/) ne sépare pas statistiquement le spectre
+de la moyenne. [AB-19](experiments/world_ab19/) atteint les deux objectifs
+moyens avec 64 cibles, tout comme la tête simple. Le seuil conditionnel
+peut laisser passer des erreurs [preuve Lean](mathematical_audit/learned/).
+Priorité Anchor : mesurer les têtes directes sur des états inédits dans
+un monde plus grand et isoler la sélection active des étiquettes. Conserver
+les contrôles spectraux et un budget d'observations explicite.

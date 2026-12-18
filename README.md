@@ -2,6 +2,14 @@
 
 [English](README.en.md) · [Audit mathématique](mathematical_audit/) · [Littérature](literature/) · [Protocoles](protocols/) · [Données](results/) · [Reproduction](README.en.md#reproduce)
 
+## AB-18 et AB-19 · Quatre directions et quelques cibles futures
+
+- [AB-18 · 96 entraînements](experiments/world_ab18/) — Les deux méthodes à deux délais atteignent 100 % sur A et 89,94 % sur B. La supériorité du contrôle spectral reste incertaine.
+- [AB-19 · 84 entraînements](experiments/world_ab19/) — Avec 64 épisodes étiquetés, TACM-Anchor atteint 99,03 % sur A et 90,03 % sur B. La tête auxiliaire simple atteint aussi les deux objectifs. Les entrées ne prennent que 16 valeurs.
+- [Preuves Lean AB-16 à AB-19](mathematical_audit/learned/) — Une pénalité Anchor nulle peut coexister avec 37,5 % d'erreurs sur la banque. [Reçu des 16 fichiers](evidence/lean-ab19/audit.json) · [Extension sur les paires proches](mathematical_audit/paired_audit/2026-12-18-proximite/)
+
+Les contrôles Lean portent sur des propriétés mathématiques. Les entraînements et intervalles de confiance relèvent des contrôles Python.
+
 ## AB-16 et AB-17 · Un petit JEPA apprend-il les deux facteurs ?
 
 **Aucune des huit méthodes d'AB-17 n'atteint simultanément 98 % sur A courant et 90 % sur B futur.** Les résultats concernent des sondes linéaires sur un monde synthétique et des modèles entraînés sur CPU.

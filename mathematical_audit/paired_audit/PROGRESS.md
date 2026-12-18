@@ -21,3 +21,12 @@ protocole de test réalisable. Relecture contradictoire à effectuer.
 ## 18 décembre 2026 · Collisions entre classes
 
 [Rejeu et veille](2026-12-18-collisions/README.md). error_floor, clash_cap et semantic_bound compilés avec les seuls propext, Classical.choice et Quot.sound. Sur banque binaire étiquetée, toute borne inférieure de l'erreur optimale en nombre d'états minore les collisions croisées. Le fond fixé échoue dans 14 cas sur 256. Prochaine obligation, traiter la proximité avec marge explicite et chercher un contre-exemple sans marge. Relecture indépendante ouverte.
+
+## 18 décembre 2026 · Proximité et marge
+
+[Rejeu et veille](2026-12-18-proximite/README.md). Sept nouvelles déclarations
+dont margin_iff_cover et margin_bound compilées avec propext, Classical.choice
+et Quot.sound. Sur 4 096 banques, 4 048 surestimations par comptage brut,
+aucun désaccord des minima. La proximité ne garantit aucune erreur de signe.
+Prochaine obligation, dériver B d'un ensemble de paires disjointes avec
+incertitude certifiée sur les distances. Relecture indépendante ouverte.

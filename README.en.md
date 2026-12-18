@@ -2,6 +2,14 @@
 
 [French report and tables](README.md) · [Methods](docs/methods.md) · [Sources](literature/) · [Protocols](protocols/)
 
+## AB-18 and AB-19 · Four directions and a few delayed labels
+
+- [AB-18 · 96 runs](experiments/world_ab18/) — Both two-lag methods achieved 100% on A and 89.94% on B. The advantage of spectral control remains uncertain.
+- [AB-19 · 84 runs](experiments/world_ab19/) — With 64 labeled episodes, TACM-Anchor reached 99.03% on A and 90.03% on B. Plain auxiliary supervision also met both targets. There are only 16 possible input states.
+- [Lean proofs for AB-16 through AB-19](mathematical_audit/learned/) — The Anchor penalty can vanish despite 37.5% errors on the bank. [16-file audit](evidence/lean-ab19/audit.json) · [Near-pair extension](mathematical_audit/paired_audit/2026-12-18-proximite/)
+
+Lean checks mathematical properties. Python checks the experimental results and computes the confidence intervals.
+
 ## AB-16 and AB-17 · Does a small JEPA learn both factors?
 
 **None of the eight AB-17 methods reached both 98% on current A and 90% on future B.** These CPU experiments use linear probes on trained models in a synthetic world.

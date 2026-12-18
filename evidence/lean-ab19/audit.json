@@ -1,0 +1,606 @@
+{
+  "lean": "Lean (version 4.8.0, x86_64-unknown-linux-gnu, commit df668f00e6c0, Release)",
+  "mathlib": "b5eba595428809e96f3ed113bc7ba776c5f801ac",
+  "files": 16,
+  "distinct_names": 94,
+  "occurrences": 105,
+  "reports": [
+    {
+      "file": "experiments/world_ab/World.lean",
+      "sha256": "f80b0ae138b0bfebad3131d35d610b3aedf726a7737c05deff9910e12822d1bf",
+      "axioms": {
+        "WorldAB.gap": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "WorldAB.small_gap": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "WorldAB.collision": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "WorldAB.injective": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "WorldAB.hidden_path": [
+          "Quot.sound"
+        ],
+        "WorldAB.cell_signal": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "WorldAB.signal_cases": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      }
+    },
+    {
+      "file": "experiments/world_ab04/Attenuation.lean",
+      "sha256": "6427f18456861a44806d5740bb0fb0fa2b0fc56b8aff5681b0df77570773d5ee",
+      "axioms": {
+        "LatentSignal.product_kernel": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "LatentSignal.common_factor": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "LatentSignal.finite_attenuation": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      }
+    },
+    {
+      "file": "experiments/world_ab08/Parity.lean",
+      "sha256": "ffe1dd6176f2e72b7da3e4ab13c9fd97486126657a9f733e7592a803bc41054a",
+      "axioms": {
+        "ABParity.first_zero": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "ABParity.second_zero": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "ABParity.third": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "ABParity.fourth_obstruction": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      }
+    },
+    {
+      "file": "experiments/world_ab10/Collision.lean",
+      "sha256": "27140abf7b44dabbf775021465c04a473754c2bdbd799896da50bff2a9d16c25",
+      "axioms": {
+        "PassiveAB.transfer": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "PassiveAB.average_risk": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "PassiveAB.numeric_bound": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "PassiveAB.paired_probability": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      }
+    },
+    {
+      "file": "experiments/world_ab10/Decisions.lean",
+      "sha256": "5c763559f18cd9f67a32344550a884646c46c9e5f7f47d0e60c8704ceee09d26",
+      "axioms": {
+        "ABAudit.wrongSignal": [
+          "propext"
+        ],
+        "ABAudit.wrongDefect": [
+          "propext"
+        ],
+        "ABAudit.errorBudget": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      }
+    },
+    {
+      "file": "experiments/world_ab10/Mixture.lean",
+      "sha256": "4eeb5e2505523d556992ce6763f4e22dfa7dba78faeece986db798487f582059",
+      "axioms": {
+        "PassiveAB.fresh": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "PassiveAB.mixture": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "PassiveAB.twice": [
+          "Quot.sound",
+          "propext"
+        ]
+      }
+    },
+    {
+      "file": "mathematical_audit/Control.lean",
+      "sha256": "c1525d828635f6870997c5bc6c8befc22baa561111f83dbb04aceb298e151bd9",
+      "axioms": {
+        "TacmJepa.centered_projection": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "TacmJepa.inactive": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      }
+    },
+    {
+      "file": "mathematical_audit/active/Active.lean",
+      "sha256": "8393d0f74d1be4624052b9b72f4c78326cd77e35aafc7bd0994cecc55d0e6cb9",
+      "axioms": {
+        "ActiveRisk.pair_floor": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "ActiveRisk.extreme": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "ActiveRisk.blind": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "ActiveRisk.mono": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "ActiveRisk.decreasing": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "ActiveRisk.adaptive_bound": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      }
+    },
+    {
+      "file": "mathematical_audit/learned/Learned.lean",
+      "sha256": "3dd54f7ece807fd19dd7533c34da927893266c5b874ae49140ba6fa69f52d97d",
+      "axioms": {
+        "LearnedAudit.scale_error": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "LearnedAudit.scaled_mse": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "LearnedAudit.future_accuracy": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "LearnedAudit.ceiling": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "LearnedAudit.compensate": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "LearnedAudit.overlap": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "LearnedAudit.inactive": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "LearnedAudit.errors_cost": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "LearnedAudit.bank_bound": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "LearnedAudit.below_entropy": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "LearnedAudit.false_comfort": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "LearnedAudit.pilot_budgets": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      }
+    },
+    {
+      "file": "mathematical_audit/paired_audit/2026-12-18-blocs/Combined.lean",
+      "sha256": "3e19dadd8a9484d4e76fffd1e5a493deba45371df670ab028bb03190df464720",
+      "axioms": {
+        "WithoutReplacement.counts": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "WithoutReplacement.limit": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "WithoutReplacement.cutoff": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "WithoutReplacement.product_bound": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "WithoutReplacement.compare_budget": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "WithoutReplacement.lower_bound": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "WithoutReplacement.from_cells": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      }
+    },
+    {
+      "file": "mathematical_audit/paired_audit/2026-12-18-sans-remise/Count.lean",
+      "sha256": "c397bb3e06243f7524fbb6c894f84b749f8bc6b8f6d0977614143eafaba9d9f4",
+      "axioms": {
+        "WithoutReplacement.counts": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "WithoutReplacement.limit": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "WithoutReplacement.cutoff": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "WithoutReplacement.product_bound": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      }
+    },
+    {
+      "file": "mathematical_audit/paired_audit/2026-12-18-tickets/Tickets.lean",
+      "sha256": "e8f2b8fa2d3266b68510bb8496c6e0ab4c69975418fea3ce5c96c4f713cecb3f",
+      "axioms": {
+        "WithoutReplacement.counts": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "WithoutReplacement.limit": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "WithoutReplacement.cutoff": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "WithoutReplacement.product_bound": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "WithoutReplacement.compare_budget": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "WithoutReplacement.lower_bound": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "WithoutReplacement.from_cells": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "WithoutReplacement.total_tickets": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "WithoutReplacement.ticket_policy": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "WithoutReplacement.indexed_policy": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "WithoutReplacement.indexed_bound": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      }
+    },
+    {
+      "file": "mathematical_audit/paired_audit/Audit.lean",
+      "sha256": "1377c5caa8033d76e07b589e4cc7e5a4ff74e47308cc07bb58fba5a5f4d34fdb",
+      "axioms": {
+        "PairedAudit.collision_fails": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "PairedAudit.opposite_is_insufficient": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "PairedAudit.adaptive_miss": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "PairedAudit.exploration_floor": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "PairedAudit.separation": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "PairedAudit.nonneg_bound": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      }
+    },
+    {
+      "file": "mathematical_audit/passive/Passive.lean",
+      "sha256": "e0ea1c8b9a6194bce6664effee89a3052fd1b8e33ed1507dee76ac79a6e096d7",
+      "axioms": {
+        "PassiveRisk.av_const": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "PassiveRisk.av_le": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "PassiveRisk.av_add": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "PassiveRisk.av_div": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "PassiveRisk.commute": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "PassiveRisk.flip_twice": [
+          "Quot.sound",
+          "propext"
+        ],
+        "PassiveRisk.flip_avg": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "PassiveRisk.inside": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "PassiveRisk.flip_cost": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "PassiveRisk.one_step": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "PassiveRisk.step_budget": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "PassiveRisk.passive": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "PassiveRisk.passive_cap": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "PassiveRisk.finite_cap": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "PassiveRisk.auxiliary_cap": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "PassiveRisk.signed_cap": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "PassiveRisk.raw_cap": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "PassiveRisk.mismatch_rate": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "PassiveRisk.tight_two": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "PassiveRisk.recover_label": []
+      }
+    },
+    {
+      "file": "mathematical_audit/semantic/Semantic.lean",
+      "sha256": "56a89fb5170da5fb87e616c1e253c828e2ea60d8b2eee05d37e4b54b521e1468",
+      "axioms": {
+        "SemanticAudit.equal_audit": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "SemanticAudit.masked": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "SemanticAudit.useful_cap": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "SemanticAudit.useful_attained": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "SemanticAudit.estimation_limit": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "SemanticAudit.estimation_tight": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "SemanticAudit.action": [],
+        "SemanticAudit.flip": [],
+        "SemanticAudit.reset_decode": []
+      }
+    },
+    {
+      "file": "mathematical_audit/sequential/Curtail.lean",
+      "sha256": "c174cd6a3da65136eded53021e69469b254ee33e9d85f170fa31e62b3895b1ed",
+      "axioms": {
+        "Curtail.sound": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "Curtail.necessary": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "Curtail.feasible": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "Curtail.identical": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      }
+    }
+  ]
+}
