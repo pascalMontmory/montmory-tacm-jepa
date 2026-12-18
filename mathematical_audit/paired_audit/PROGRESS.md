@@ -13,3 +13,7 @@ protocole de test réalisable. Relecture contradictoire à effectuer.
 ## 18 décembre 2026 · Minorant et blocs
 
 [Rejeu vérifié](2026-12-18-blocs/README.md). compare_budget, lower_bound et from_cells compilés avec propext, Classical.choice et Quot.sound. Quatre erreurs concentrées réfutent le comptage naïf. 80 640 contrôles exacts passent avec le bon minorant. Prochaine obligation : prouver Policy pour le mélange par tickets au-delà des six blocs énumérés. Relecture indépendante ouverte.
+
+## 18 décembre 2026 · Tickets
+
+[Rejeu et veille](2026-12-18-tickets/README.md). total_tickets, ticket_policy, indexed_policy et indexed_bound compilés avec propext, Classical.choice et Quot.sound. Un indice périmé peut perdre la moitié de la masse. 14 300 lois valides vérifiées. Reste à établir le lien entre défaut physique et information sur la cible future. Relecture indépendante ouverte.
