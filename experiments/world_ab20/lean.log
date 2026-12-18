@@ -1,0 +1,3 @@
+'Transfer.credit_formula' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Transfer.exact_average' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Transfer.paired_difference' depends on axioms: [propext, Classical.choice, Quot.sound]

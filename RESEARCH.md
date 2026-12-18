@@ -182,3 +182,12 @@ peut laisser passer des erreurs [preuve Lean](mathematical_audit/learned/).
 Priorité Anchor : mesurer les têtes directes sur des états inédits dans
 un monde plus grand et isoler la sélection active des étiquettes. Conserver
 les contrôles spectraux et un budget d'observations explicite.
+
+## 2026-12-18 · AB-20, acquisition sur contextes réservés
+
+[Résultats et rejeu](experiments/world_ab20/README.md). À 64 cibles,
+la tête simple active atteint 85,58 % contre 83,38 % pour Anchor active.
+Le gain de sélection face au hasard reste incertain. Le rejeu à exemples
+fixés défavorise le seuil Anchor v0 pour les deux sources. Conserver la
+perte simple comme référence. Une piste à tester est une banque séparée
+pour le diagnostic, sans arrêt sur les exemples réutilisés pour apprendre.
