@@ -2,6 +2,16 @@
 
 [French report and tables](README.md) · [Methods](docs/methods.md) · [Sources](literature/) · [Protocols](protocols/)
 
+## Delayed task in the AB world · 18 December 2026
+
+Across 256 paired runs, the A-only encoder had lower one-step prediction error than the joint E3 code (0.0374 versus 0.2322), yet scored 49.91% versus 89.88% on the delayed task. Adding SIGReg reversed the ranking for E3 but left another invertible encoding behind A alone.
+
+With a persistent random mask, identical latent path distributions can support different task accuracies. The conditional diagnostic uses outcome labels and known code probabilities. These are fixed synthetic encoders. No trained JEPA performance is inferred.
+
+[Study and reproduction](experiments/world_ab/) · [Summary](experiments/world_ab/summary.csv) · [Lean lemmas](experiments/world_ab/World.lean) · [Adaptive sampling without replacement](mathematical_audit/paired_audit/2026-12-18-sans-remise/)
+
+## CPU pilot · 17 December 2026
+
 A centered control variate reduced estimated spherical integration MSE on
 Gaussian, shifted and single-axis scale batches in a held-out test. The original
 quadratic correction fails for Student t3 because a fourth moment is required.

@@ -1,0 +1,4 @@
+'WithoutReplacement.counts' depends on axioms: [propext, Quot.sound, Classical.choice]
+'WithoutReplacement.limit' depends on axioms: [propext, Quot.sound, Classical.choice]
+'WithoutReplacement.cutoff' depends on axioms: [propext, Quot.sound, Classical.choice]
+'WithoutReplacement.product_bound' depends on axioms: [propext, Quot.sound, Classical.choice]

@@ -2,7 +2,17 @@
 
 [English](README.en.md) · [Audit mathématique](mathematical_audit/) · [Littérature](literature/) · [Protocoles](protocols/) · [Données](results/) · [Reproduction](README.en.md#reproduce)
 
-**Premier bilan CPU du 17 décembre 2026.** La piste la plus utile est une variable
+## Monde AB · 18 décembre 2026
+
+**Le code qui prédit le mieux le pas suivant peut perdre une information utile deux pas plus tard.** Sur 256 répétitions, le code A seul obtient une erreur de prédiction de 0,0374 et réussit la tâche future dans 49,91 % des cas. Le code E3 qui conserve A et B atteint 89,88 % malgré une erreur de 0,2322. Ajouter SIGReg inverse ce classement pour E3, mais pas pour un autre codage injectif des mêmes variables.
+
+Dans une variante à masque constant, deux codes ont la même loi sur tout historique latent et des précisions optimales de 90 % et 50 %. Le diagnostic conditionnel utilise des étiquettes futures et des probabilités connues. Il reste à le tester sur des représentations apprises.
+
+[Étude et reproduction](experiments/world_ab/) · [Données](experiments/world_ab/raw.csv) · [Revue indépendante](experiments/world_ab/review.md) · [Lemmes Lean](experiments/world_ab/World.lean) · [Audit adaptatif sans remise](mathematical_audit/paired_audit/2026-12-18-sans-remise/)
+
+## Premier bilan CPU · 17 décembre 2026
+
+La piste la plus utile est une variable
 de contrôle centrée qui exploite la moyenne du lot. La mémoire markovienne
 n'a pas démontré de gain. Aucun réseau JEPA entraîné ici, aucune conclusion
 sémantique ou industrielle.

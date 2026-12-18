@@ -5,3 +5,7 @@ contrôlées par #print axioms, dont la borne récursive et l'obstruction par
 collision. Calcul exact sur petite banque dans tools/check.py. À prouver ensuite
 le dénombrement sans remise sur histoires accessibles, puis la validité d'un
 protocole de test réalisable. Relecture contradictoire à effectuer.
+
+## 18 décembre 2026 · Sans remise
+
+[Count.lean et contrôles](2026-12-18-sans-remise/README.md). counts, limit, cutoff et product_bound compilés avec propext, Quot.sound et Classical.choice. Produit atteint au pire dans 3 072 cas exacts. La marge seule laisse passer un gain dépendant du fond. Suite : audit de blocs complets, application à un minorant B et contrôle de la politique réalisée. Relecture indépendante encore ouverte.

@@ -1,0 +1,5 @@
+epsilon 0 cases 768 mismatches 0
+epsilon 1/4 cases 768 mismatches 0
+epsilon 1/2 cases 768 mismatches 0
+epsilon 1 cases 768 mismatches 0
+replacement control 1/4 without replacement 0
