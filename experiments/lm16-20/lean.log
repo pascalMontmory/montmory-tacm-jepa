@@ -1,0 +1,29 @@
+Lean (version 4.8.0, x86_64-unknown-linux-gnu, commit df668f00e6c0, Release)
+1844b10f220ad912d001673efd73a9266e4d6424
+84b89bdf9d121af932b6b756d176fbd88dd7fa4820c86cae654d6682c1116afb  PRNG/FiniteLaw.lean
+6da49fb65ed4543520e731427c39fd81be7b4cd6bb5d27c610c0eb9057128829  PRNG/FiniteKernel.lean
+96de5431db34357b072684843d16542d8d0bc1a808281289432308d61e21f47a  PRNG/LawOperations.lean
+e03919ab7260398f409cf7d6e309f3483af239054b16069cb9e6a73ad2c53fb9  PRNG/CertifiedControl.lean
+6be02f27f7332b78d8cd08b646ae1030f520d53cc166a8aefc05ecebb932ee9b  PRNG/PredictableControl.lean
+bc7d7195ea44d295008242a21cf655ceeb2bd5fcdf230e20d5b040676cccbde2  PRNG/Allocation.lean
+6928007228b54813454b4642da1cf6c8483a9c63ef4c9f3684a40938df071d4e  PRNG/FiniteProbability.lean
+69755fa0122778974ec6971aa5faa2f7a675478e8df159f9e8a99d2a73b4d89a  PRNG/FiniteSupport.lean
+197f21c60e7c6da3a4762437c4e89851ca40de9f5cae15a394a5efca5025493e  PRNG/Counter.lean
+531e27015c3989895a98f682825c0044a13d8f963cc92a3a5af74022318512a5  PRNG/FiniteDynamics.lean
+8452cd1e71b66e4efce85888621c1d53df828927094a748291670ae2e9e6c957  PRNG/Entropy.lean
+c6bfb997411085a6f616c9571ff0f03d0af2c0891daf0ef32a93b15f28c6c977  Training.lean
+'Training.bias_centered' depends on axioms: [propext, Quot.sound, Classical.choice]
+`#`-commands, such as '#print', are not allowed in 'Mathlib' [linter.hashCommand]
+'Training.marginal' depends on axioms: [propext, Classical.choice, Quot.sound]
+`#`-commands, such as '#print', are not allowed in 'Mathlib' [linter.hashCommand]
+'Training.allocation_floor' depends on axioms: [propext, Quot.sound, Classical.choice]
+`#`-commands, such as '#print', are not allowed in 'Mathlib' [linter.hashCommand]
+'Training.permutation' depends on axioms: [propext, Classical.choice, Quot.sound]
+`#`-commands, such as '#print', are not allowed in 'Mathlib' [linter.hashCommand]
+'Training.entropy_cap' depends on axioms: [propext, Quot.sound, Classical.choice]
+`#`-commands, such as '#print', are not allowed in 'Mathlib' [linter.hashCommand]
+'Training.reweight' depends on axioms: [propext, Quot.sound, Classical.choice]
+`#`-commands, such as '#print', are not allowed in 'Mathlib' [linter.hashCommand]
+'Training.stale_table' depends on axioms: [propext, Quot.sound, Classical.choice]
+`#`-commands, such as '#print', are not allowed in 'Mathlib' [linter.hashCommand]
+exit=0

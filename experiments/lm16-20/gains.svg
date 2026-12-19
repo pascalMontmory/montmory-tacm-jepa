@@ -1,0 +1,142 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="555" viewBox="0 0 800 555">
+<title>Gain de perte réservée par rapport au tirage indépendant</title>
+<rect width="800" height="555" fill="#f3f7fa"/>
+<g font-family="sans-serif" fill="#163048" font-size="14" text-anchor="middle">
+<text x="400" y="33" font-weight="bold" font-size="20">Gain face au tirage indépendant après 256 mises à jour</text>
+<text x="400" y="59">Un point par graine · le losange indique la moyenne · à droite de zéro, le modèle progresse</text>
+<text x="278" y="91" fill="#006c66" font-weight="bold">Première série</text>
+<text x="527" y="91" fill="#ac481d" font-weight="bold">Réplication</text>
+<path d="M151.0 108v366" stroke="#c8d6dd" stroke-dasharray="4 3"/>
+<text x="151.0" y="495">-20</text>
+<path d="M226.0 108v366" stroke="#c8d6dd" stroke-dasharray="4 3"/>
+<text x="226.0" y="495">-15</text>
+<path d="M301.0 108v366" stroke="#c8d6dd" stroke-dasharray="4 3"/>
+<text x="301.0" y="495">-10</text>
+<path d="M376.0 108v366" stroke="#c8d6dd" stroke-dasharray="4 3"/>
+<text x="376.0" y="495">-5</text>
+<path d="M451.0 108v366" stroke="#253b52" stroke-dasharray="4 3"/>
+<text x="451.0" y="495">0</text>
+<path d="M526.0 108v366" stroke="#c8d6dd" stroke-dasharray="4 3"/>
+<text x="526.0" y="495">5</text>
+<path d="M601.0 108v366" stroke="#9a4f23" stroke-dasharray="4 3"/>
+<text x="601.0" y="495">10</text>
+<path d="M676.0 108v366" stroke="#c8d6dd" stroke-dasharray="4 3"/>
+<text x="676.0" y="495">15</text>
+<path d="M751.0 108v366" stroke="#c8d6dd" stroke-dasharray="4 3"/>
+<text x="751.0" y="495">20</text>
+<text x="73" y="142">LM-16</text>
+<circle cx="458.10" cy="119.70" r="3" fill="#006c66" opacity="0.62"/>
+<circle cx="459.62" cy="121.50" r="3" fill="#006c66" opacity="0.62"/>
+<circle cx="453.83" cy="123.30" r="3" fill="#006c66" opacity="0.62"/>
+<circle cx="462.22" cy="125.10" r="3" fill="#006c66" opacity="0.62"/>
+<circle cx="457.09" cy="126.90" r="3" fill="#006c66" opacity="0.62"/>
+<circle cx="459.07" cy="128.70" r="3" fill="#006c66" opacity="0.62"/>
+<circle cx="452.48" cy="130.50" r="3" fill="#006c66" opacity="0.62"/>
+<circle cx="458.78" cy="132.30" r="3" fill="#006c66" opacity="0.62"/>
+<path d="M457.65 119l6 7 -6 7 -6 -7Z" stroke="white" fill="#006c66"/>
+<circle cx="454.86" cy="141.70" r="3" fill="#ac481d" opacity="0.62"/>
+<circle cx="456.40" cy="143.50" r="3" fill="#ac481d" opacity="0.62"/>
+<circle cx="460.73" cy="145.30" r="3" fill="#ac481d" opacity="0.62"/>
+<circle cx="455.47" cy="147.10" r="3" fill="#ac481d" opacity="0.62"/>
+<circle cx="456.75" cy="148.90" r="3" fill="#ac481d" opacity="0.62"/>
+<circle cx="455.45" cy="150.70" r="3" fill="#ac481d" opacity="0.62"/>
+<circle cx="456.51" cy="152.50" r="3" fill="#ac481d" opacity="0.62"/>
+<circle cx="460.97" cy="154.30" r="3" fill="#ac481d" opacity="0.62"/>
+<path d="M457.14 141l6 7 -6 7 -6 -7Z" stroke="white" fill="#ac481d"/>
+<text x="73" y="203">LM-17</text>
+<circle cx="428.44" cy="180.70" r="3" fill="#006c66" opacity="0.62"/>
+<circle cx="691.94" cy="182.50" r="3" fill="#006c66" opacity="0.62"/>
+<circle cx="326.15" cy="184.30" r="3" fill="#006c66" opacity="0.62"/>
+<circle cx="628.09" cy="186.10" r="3" fill="#006c66" opacity="0.62"/>
+<circle cx="494.75" cy="187.90" r="3" fill="#006c66" opacity="0.62"/>
+<circle cx="439.51" cy="189.70" r="3" fill="#006c66" opacity="0.62"/>
+<circle cx="359.88" cy="191.50" r="3" fill="#006c66" opacity="0.62"/>
+<circle cx="525.97" cy="193.30" r="3" fill="#006c66" opacity="0.62"/>
+<path d="M486.84 180l6 7 -6 7 -6 -7Z" stroke="white" fill="#006c66"/>
+<circle cx="369.20" cy="202.70" r="3" fill="#ac481d" opacity="0.62"/>
+<circle cx="581.69" cy="204.50" r="3" fill="#ac481d" opacity="0.62"/>
+<circle cx="495.91" cy="206.30" r="3" fill="#ac481d" opacity="0.62"/>
+<circle cx="369.34" cy="208.10" r="3" fill="#ac481d" opacity="0.62"/>
+<circle cx="444.45" cy="209.90" r="3" fill="#ac481d" opacity="0.62"/>
+<circle cx="266.55" cy="211.70" r="3" fill="#ac481d" opacity="0.62"/>
+<circle cx="594.60" cy="213.50" r="3" fill="#ac481d" opacity="0.62"/>
+<circle cx="553.66" cy="215.30" r="3" fill="#ac481d" opacity="0.62"/>
+<path d="M459.42 202l6 7 -6 7 -6 -7Z" stroke="white" fill="#ac481d"/>
+<text x="73" y="264">Quotas égaux</text>
+<circle cx="428.44" cy="241.70" r="3" fill="#006c66" opacity="0.62"/>
+<circle cx="691.94" cy="243.50" r="3" fill="#006c66" opacity="0.62"/>
+<circle cx="326.15" cy="245.30" r="3" fill="#006c66" opacity="0.62"/>
+<circle cx="628.09" cy="247.10" r="3" fill="#006c66" opacity="0.62"/>
+<circle cx="494.75" cy="248.90" r="3" fill="#006c66" opacity="0.62"/>
+<circle cx="439.51" cy="250.70" r="3" fill="#006c66" opacity="0.62"/>
+<circle cx="359.88" cy="252.50" r="3" fill="#006c66" opacity="0.62"/>
+<circle cx="525.97" cy="254.30" r="3" fill="#006c66" opacity="0.62"/>
+<path d="M486.84 241l6 7 -6 7 -6 -7Z" stroke="white" fill="#006c66"/>
+<circle cx="369.20" cy="263.70" r="3" fill="#ac481d" opacity="0.62"/>
+<circle cx="581.69" cy="265.50" r="3" fill="#ac481d" opacity="0.62"/>
+<circle cx="495.91" cy="267.30" r="3" fill="#ac481d" opacity="0.62"/>
+<circle cx="369.34" cy="269.10" r="3" fill="#ac481d" opacity="0.62"/>
+<circle cx="444.45" cy="270.90" r="3" fill="#ac481d" opacity="0.62"/>
+<circle cx="266.55" cy="272.70" r="3" fill="#ac481d" opacity="0.62"/>
+<circle cx="594.60" cy="274.50" r="3" fill="#ac481d" opacity="0.62"/>
+<circle cx="553.66" cy="276.30" r="3" fill="#ac481d" opacity="0.62"/>
+<path d="M459.42 263l6 7 -6 7 -6 -7Z" stroke="white" fill="#ac481d"/>
+<text x="73" y="325">LM-18</text>
+<circle cx="485.24" cy="302.70" r="3" fill="#006c66" opacity="0.62"/>
+<circle cx="659.12" cy="304.50" r="3" fill="#006c66" opacity="0.62"/>
+<circle cx="424.44" cy="306.30" r="3" fill="#006c66" opacity="0.62"/>
+<circle cx="670.97" cy="308.10" r="3" fill="#006c66" opacity="0.62"/>
+<circle cx="484.49" cy="309.90" r="3" fill="#006c66" opacity="0.62"/>
+<circle cx="410.54" cy="311.70" r="3" fill="#006c66" opacity="0.62"/>
+<circle cx="310.99" cy="313.50" r="3" fill="#006c66" opacity="0.62"/>
+<circle cx="487.03" cy="315.30" r="3" fill="#006c66" opacity="0.62"/>
+<path d="M491.60 302l6 7 -6 7 -6 -7Z" stroke="white" fill="#006c66"/>
+<circle cx="428.66" cy="324.70" r="3" fill="#ac481d" opacity="0.62"/>
+<circle cx="527.31" cy="326.50" r="3" fill="#ac481d" opacity="0.62"/>
+<circle cx="507.21" cy="328.30" r="3" fill="#ac481d" opacity="0.62"/>
+<circle cx="383.89" cy="330.10" r="3" fill="#ac481d" opacity="0.62"/>
+<circle cx="495.95" cy="331.90" r="3" fill="#ac481d" opacity="0.62"/>
+<circle cx="416.04" cy="333.70" r="3" fill="#ac481d" opacity="0.62"/>
+<circle cx="465.47" cy="335.50" r="3" fill="#ac481d" opacity="0.62"/>
+<circle cx="453.31" cy="337.30" r="3" fill="#ac481d" opacity="0.62"/>
+<path d="M459.73 324l6 7 -6 7 -6 -7Z" stroke="white" fill="#ac481d"/>
+<text x="73" y="386">LM-19</text>
+<circle cx="419.55" cy="363.70" r="3" fill="#006c66" opacity="0.62"/>
+<circle cx="610.15" cy="365.50" r="3" fill="#006c66" opacity="0.62"/>
+<circle cx="489.47" cy="367.30" r="3" fill="#006c66" opacity="0.62"/>
+<circle cx="557.44" cy="369.10" r="3" fill="#006c66" opacity="0.62"/>
+<circle cx="465.58" cy="370.90" r="3" fill="#006c66" opacity="0.62"/>
+<circle cx="331.75" cy="372.70" r="3" fill="#006c66" opacity="0.62"/>
+<circle cx="304.52" cy="374.50" r="3" fill="#006c66" opacity="0.62"/>
+<circle cx="456.81" cy="376.30" r="3" fill="#006c66" opacity="0.62"/>
+<path d="M454.41 363l6 7 -6 7 -6 -7Z" stroke="white" fill="#006c66"/>
+<circle cx="359.77" cy="385.70" r="3" fill="#ac481d" opacity="0.62"/>
+<circle cx="560.34" cy="387.50" r="3" fill="#ac481d" opacity="0.62"/>
+<circle cx="597.89" cy="389.30" r="3" fill="#ac481d" opacity="0.62"/>
+<circle cx="495.25" cy="391.10" r="3" fill="#ac481d" opacity="0.62"/>
+<circle cx="424.77" cy="392.90" r="3" fill="#ac481d" opacity="0.62"/>
+<circle cx="297.18" cy="394.70" r="3" fill="#ac481d" opacity="0.62"/>
+<circle cx="633.21" cy="396.50" r="3" fill="#ac481d" opacity="0.62"/>
+<circle cx="370.07" cy="398.30" r="3" fill="#ac481d" opacity="0.62"/>
+<path d="M467.31 385l6 7 -6 7 -6 -7Z" stroke="white" fill="#ac481d"/>
+<text x="73" y="447">LM-20</text>
+<circle cx="452.97" cy="424.70" r="3" fill="#006c66" opacity="0.62"/>
+<circle cx="452.77" cy="426.50" r="3" fill="#006c66" opacity="0.62"/>
+<circle cx="450.72" cy="428.30" r="3" fill="#006c66" opacity="0.62"/>
+<circle cx="452.97" cy="430.10" r="3" fill="#006c66" opacity="0.62"/>
+<circle cx="452.10" cy="431.90" r="3" fill="#006c66" opacity="0.62"/>
+<circle cx="452.46" cy="433.70" r="3" fill="#006c66" opacity="0.62"/>
+<circle cx="451.44" cy="435.50" r="3" fill="#006c66" opacity="0.62"/>
+<circle cx="452.61" cy="437.30" r="3" fill="#006c66" opacity="0.62"/>
+<path d="M452.25 424l6 7 -6 7 -6 -7Z" stroke="white" fill="#006c66"/>
+<circle cx="451.64" cy="446.70" r="3" fill="#ac481d" opacity="0.62"/>
+<circle cx="451.51" cy="448.50" r="3" fill="#ac481d" opacity="0.62"/>
+<circle cx="451.83" cy="450.30" r="3" fill="#ac481d" opacity="0.62"/>
+<circle cx="452.44" cy="452.10" r="3" fill="#ac481d" opacity="0.62"/>
+<circle cx="451.80" cy="453.90" r="3" fill="#ac481d" opacity="0.62"/>
+<circle cx="451.57" cy="455.70" r="3" fill="#ac481d" opacity="0.62"/>
+<circle cx="452.44" cy="457.50" r="3" fill="#ac481d" opacity="0.62"/>
+<circle cx="452.89" cy="459.30" r="3" fill="#ac481d" opacity="0.62"/>
+<path d="M452.02 446l6 7 -6 7 -6 -7Z" stroke="white" fill="#ac481d"/>
+<text x="450" y="530">Millièmes de nat par octet · seuil de gain fixé à +10</text>
+</g></svg>

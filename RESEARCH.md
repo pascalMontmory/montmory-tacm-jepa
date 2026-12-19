@@ -356,3 +356,11 @@ de 39 à 72 %. Le gel des neuf matrices choisies conserve la perte à poids
 fixes et produit 6,92 à 8,86 % d'erreur. Avec des masques par canal et
 1 % d'erreur admissible, le plafond observé sur quatre passages distincts
 reste sous 0,61 % des produits des MLP avant et arrière.
+
+## 2026-12-19 · LM-16 à LM-20, apprentissage à budget fixe
+
+[Sept résultats Lean et 112 entraînements](experiments/lm16-20/).
+Le contrôle des fréquences réduit la variance du gradient du biais de
+79,01 % puis 75,88 %, pour seulement 0,000443 puis 0,000410 nat par octet
+gagné. Les cinq pistes échouent au seuil de 0,01 à 256 mises à jour.
+La projection de sortie de SmolLM2-135M ne possède pas ce biais.

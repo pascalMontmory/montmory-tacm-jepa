@@ -2,7 +2,7 @@
 
 [English](README.en.md) · [Audit mathématique](mathematical_audit/) · [Littérature](literature/) · [Protocoles](protocols/) · [Données](results/) · [Reproduction](README.en.md#reproduce)
 
-## LM-01 à LM-15 · Entraîner un modèle de langage hors JEPA
+## LM-01 à LM-20 · Entraîner un modèle de langage hors JEPA
 
 Les six premiers essais utilisent un petit Transformer par caractère.
 LM-07 et LM-08 évaluent SmolLM2-135M gelé sur huit ouvrages.
@@ -27,6 +27,7 @@ LM-07 et LM-08 évaluent SmolLM2-135M gelé sur huit ouvrages.
 | [LM-13](experiments/lm13/) | Peut-on partager les valeurs entre requêtes ? | Deux têtes sélectionnées, 5,45 % de produits QK et AV évités, moins de 1 % d’erreur sur quatre passages adjacents. |
 | [LM-14](experiments/lm14/) | Le partage préserve-t-il les gradients ? | LM-13 passe sur quatre extraits. Le cumul de 35 têtes dépasse les seuils de perte ou de gradient. |
 | [LM-15](experiments/lm15/) | Peut-on alléger les MLP et la rétropropagation ? | Le classement par moments améliore le choix des canaux. Les quatre variantes dépassent 1 % d’erreur de gradient. |
+| [LM-16 à LM-20](experiments/lm16-20/) | Apprendre davantage en 256 mises à jour ? | 112 entraînements. LM-16 améliore 16 paires sur 16, avec un gain inférieur au seuil pratique. |
 
 Depuis la racine, `bash experiments/check_lm.sh` vérifie les empreintes des
 sources Lean locales et recalcule les statistiques sans réentraînement.
