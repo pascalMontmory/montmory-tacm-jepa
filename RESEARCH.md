@@ -307,3 +307,12 @@ Le calcul par blocs en supervision complète ne confirme pas le seuil de
 5 % dans les deux séries. Contrôles par `bash experiments/check_lm.sh`.
 Prochaine question, mesurer le point où le coût de sélection dépasse
 l'économie de projection en faisant varier la fraction supervisée.
+
+## 2026-12-19 · LM-10, graphe du décodeur causal
+
+[Décodeur, preuves et mesures](experiments/lm10/) et [liens avec PRNG](experiments/lm10/Graph.md).
+Limiter les requêtes au dernier bloc préserve les sorties sélectionnées
+si le contexte reste disponible. Sur un lot, le gain global de 2,53 %
+reste sous le seuil fixé. Retirer également les 384 premières sources
+induit une erreur relative de gradient de 18,98 %. La borne en variation
+totale contrôle chaque coordonnée à valeurs fixées.

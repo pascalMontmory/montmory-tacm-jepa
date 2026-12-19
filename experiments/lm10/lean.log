@@ -1,0 +1,27 @@
+Lean (version 4.8.0, x86_64-unknown-linux-gnu, commit df668f00e6c0, Release)
+1844b10f220ad912d001673efd73a9266e4d6424
+84b89bdf9d121af932b6b756d176fbd88dd7fa4820c86cae654d6682c1116afb  PRNG/FiniteLaw.lean
+6da49fb65ed4543520e731427c39fd81be7b4cd6bb5d27c610c0eb9057128829  PRNG/FiniteKernel.lean
+96de5431db34357b072684843d16542d8d0bc1a808281289432308d61e21f47a  PRNG/LawOperations.lean
+8cc8680535b4774baeef524fad8ec17df98c6a285bd2c5a6b49ad48b71dc7761  Decoder.lean
+f78f60db332c1f74ae1ca1ba03ce90722c101dbaab8e9a4a7ff33948b36ac664  Extract.lean
+'LM10.selected_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+`#`-commands, such as '#print', are not allowed in 'Mathlib' [linter.hashCommand]
+'LM10.selected_loss' depends on axioms: [propext, Quot.sound, Classical.choice]
+`#`-commands, such as '#print', are not allowed in 'Mathlib' [linter.hashCommand]
+'LM10.value_stability' depends on axioms: [propext, Quot.sound, Classical.choice]
+`#`-commands, such as '#print', are not allowed in 'Mathlib' [linter.hashCommand]
+'LM10.visible_positive' depends on axioms: [propext, Classical.choice, Quot.sound]
+`#`-commands, such as '#print', are not allowed in 'Mathlib' [linter.hashCommand]
+'LM10.drop_prefix_counterexample' depends on axioms: [propext, Classical.choice, Quot.sound]
+`#`-commands, such as '#print', are not allowed in 'Mathlib' [linter.hashCommand]
+'LM10.row_causal' depends on axioms: [propext, Classical.choice, Quot.sound]
+`#`-commands, such as '#print', are not allowed in 'Mathlib' [linter.hashCommand]
+'LM10.stack_causal' depends on axioms: [propext, Classical.choice, Quot.sound]
+`#`-commands, such as '#print', are not allowed in 'Mathlib' [linter.hashCommand]
+'LM10.predict_causal' depends on axioms: [propext, Classical.choice, Quot.sound]
+`#`-commands, such as '#print', are not allowed in 'Mathlib' [linter.hashCommand]
+'LM10.drop_bound' depends on axioms: [propext, Quot.sound, Classical.choice]
+`#`-commands, such as '#print', are not allowed in 'Mathlib' [linter.hashCommand]
+78 edges.csv
+exit=0
