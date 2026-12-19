@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="790" height="465" viewBox="0 0 790 465">
+<title>LM-21 · gain de perte sur les passages réservés à 1 024 pas</title>
+<rect width="790" height="465" fill="#f3f7fa"/>
+<g font-family="sans-serif" fill="#163048" font-size="14" text-anchor="middle">
+<text x="395" y="33" font-weight="bold" font-size="20">Effet de la correction sur le Transformer à poids partagés</text>
+<text x="395" y="59">Perte témoin moins perte corrigée en nats par octet · un gain positif favorise la correction</text>
+<path d="M75 361.0h665" stroke="#ccdae3" stroke-dasharray="4 3"/>
+<text x="41" y="366.0" fill="#ccdae3">-0,06</text>
+<path d="M75 330.4117647058824h665" stroke="#ccdae3" stroke-dasharray="4 3"/>
+<text x="41" y="335.4117647058824" fill="#ccdae3">-0,04</text>
+<path d="M75 299.8235294117647h665" stroke="#ccdae3" stroke-dasharray="4 3"/>
+<text x="41" y="304.8235294117647" fill="#ccdae3">-0,02</text>
+<path d="M75 269.2352941176471h665" stroke="#253b52" stroke-dasharray="4 3"/>
+<text x="41" y="274.2352941176471" fill="#253b52">0,00</text>
+<path d="M75 253.94117647058823h665" stroke="#a44822" stroke-dasharray="4 3"/>
+<text x="41" y="258.94117647058823" fill="#a44822">0,01</text>
+<path d="M75 238.6470588235294h665" stroke="#ccdae3" stroke-dasharray="4 3"/>
+<text x="41" y="243.6470588235294" fill="#ccdae3">0,02</text>
+<path d="M75 208.05882352941177h665" stroke="#ccdae3" stroke-dasharray="4 3"/>
+<text x="41" y="213.05882352941177" fill="#ccdae3">0,04</text>
+<path d="M75 177.47058823529412h665" stroke="#ccdae3" stroke-dasharray="4 3"/>
+<text x="41" y="182.47058823529412" fill="#ccdae3">0,06</text>
+<path d="M75 146.88235294117646h665" stroke="#ccdae3" stroke-dasharray="4 3"/>
+<text x="41" y="151.88235294117646" fill="#ccdae3">0,08</text>
+<path d="M75 116.29411764705881h665" stroke="#ccdae3" stroke-dasharray="4 3"/>
+<text x="41" y="121.29411764705881" fill="#ccdae3">0,10</text>
+<text x="85" y="389">64</text>
+<text x="214" y="389">256</text>
+<text x="386" y="389">512</text>
+<text x="558" y="389">768</text>
+<text x="730" y="389">1024</text>
+<polyline points="85,211.24 128,206.97 171,211.14 214,215.55 257,235.34 300,231.67 343,226.50 386,267.11 429,249.15 472,286.99 515,256.43 558,255.20 601,266.34 644,261.12 687,278.57 730,269.50" stroke="#98b2c4" fill="none" stroke-width="1.5"/>
+<polyline points="85,250.34 128,138.87 171,200.13 214,219.01 257,240.35 300,237.51 343,241.48 386,244.50 429,263.87 472,272.75 515,269.56 558,302.07 601,305.22 644,292.90 687,302.05 730,305.72" stroke="#98b2c4" fill="none" stroke-width="1.5"/>
+<polyline points="85,255.00 128,231.21 171,244.11 214,231.92 257,242.74 300,250.39 343,249.49 386,258.85 429,264.89 472,227.98 515,245.74 558,263.30 601,245.42 644,257.68 687,252.90 730,257.05" stroke="#98b2c4" fill="none" stroke-width="1.5"/>
+<polyline points="85,161.17 128,223.41 171,233.97 214,241.64 257,248.01 300,239.08 343,229.02 386,223.60 429,221.01 472,225.24 515,224.62 558,234.85 601,229.81 644,241.04 687,246.27 730,250.27" stroke="#98b2c4" fill="none" stroke-width="1.5"/>
+<polyline points="85,218.35 128,180.50 171,260.40 214,252.51 257,257.36 300,249.55 343,240.70 386,246.29 429,225.94 472,213.97 515,224.81 558,231.69 601,228.74 644,203.46 687,195.76 730,176.74" stroke="#98b2c4" fill="none" stroke-width="1.5"/>
+<polyline points="85,187.95 128,235.02 171,213.36 214,233.29 257,256.61 300,248.46 343,245.11 386,264.52 429,288.33 472,293.21 515,312.43 558,319.54 601,321.44 644,356.38 687,335.61 730,341.72" stroke="#98b2c4" fill="none" stroke-width="1.5"/>
+<polyline points="85,220.49 128,114.86 171,188.25 214,191.51 257,222.06 300,231.37 343,234.28 386,240.33 429,261.12 472,273.79 515,255.60 558,292.42 601,284.47 644,295.93 687,318.65 730,306.51" stroke="#98b2c4" fill="none" stroke-width="1.5"/>
+<polyline points="85,226.15 128,182.71 171,178.30 214,211.37 257,197.00 300,215.99 343,247.00 386,244.86 429,239.99 472,236.63 515,230.18 558,252.00 601,245.44 644,238.46 687,258.70 730,260.02" stroke="#98b2c4" fill="none" stroke-width="1.5"/>
+<polyline points="85,216.34 128,189.20 171,216.21 214,224.60 257,237.43 300,238.00 343,239.20 386,248.76 429,251.79 472,253.82 515,252.42 558,268.88 601,265.86 644,268.37 687,273.56 730,270.94" stroke="#006a61" fill="none" stroke-width="4"/>
+<circle cx="85" cy="216.34" r="4" fill="#006a61"/>
+<circle cx="128" cy="189.20" r="4" fill="#006a61"/>
+<circle cx="171" cy="216.21" r="4" fill="#006a61"/>
+<circle cx="214" cy="224.60" r="4" fill="#006a61"/>
+<circle cx="257" cy="237.43" r="4" fill="#006a61"/>
+<circle cx="300" cy="238.00" r="4" fill="#006a61"/>
+<circle cx="343" cy="239.20" r="4" fill="#006a61"/>
+<circle cx="386" cy="248.76" r="4" fill="#006a61"/>
+<circle cx="429" cy="251.79" r="4" fill="#006a61"/>
+<circle cx="472" cy="253.82" r="4" fill="#006a61"/>
+<circle cx="515" cy="252.42" r="4" fill="#006a61"/>
+<circle cx="558" cy="268.88" r="4" fill="#006a61"/>
+<circle cx="601" cy="265.86" r="4" fill="#006a61"/>
+<circle cx="644" cy="268.37" r="4" fill="#006a61"/>
+<circle cx="687" cy="273.56" r="4" fill="#006a61"/>
+<circle cx="730" cy="270.94" r="4" fill="#006a61"/>
+<text x="395" y="411">Mises à jour</text>
+<text x="176" y="441" fill="#52778a">8 paires de trajectoires</text>
+<text x="404" y="441" fill="#006a61" font-weight="bold">Gain moyen</text>
+<text x="616" y="441" fill="#a44822">Seuil de 0,01</text>
+</g></svg>

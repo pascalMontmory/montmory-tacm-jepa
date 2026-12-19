@@ -364,3 +364,11 @@ Le contrôle des fréquences réduit la variance du gradient du biais de
 79,01 % puis 75,88 %, pour seulement 0,000443 puis 0,000410 nat par octet
 gagné. Les cinq pistes échouent au seuil de 0,01 à 256 mises à jour.
 La projection de sortie de SmolLM2-135M ne possède pas ce biais.
+
+## 2026-12-19 · LM-21, correction matricielle sans biais
+
+[Étude et preuves](experiments/lm21/). Sur le petit Transformer à poids
+partagés, 24 paires favorables sur 24 à 256 pas, puis 4 sur 8 à 1 024 pas
+dans la série prolongée. Deux populations de SmolLM2 à checkpoint fixe
+montrent une réduction de 16,20 % et 19,02 % de la variance du gradient
+de la matrice partagée. La convergence de SmolLM2 reste à tester.

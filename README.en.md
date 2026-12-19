@@ -2,7 +2,7 @@
 
 [French report and tables](README.md) · [Methods](docs/methods.md) · [Sources](literature/) · [Protocols](protocols/)
 
-## LM-01 to LM-20 · Autoregressive language modelling
+## LM-01 to LM-21 · Autoregressive language modelling
 
 LM-01 through LM-06 use a small character-level Transformer. LM-07
 and LM-08 evaluate frozen SmolLM2-135M with a book-specific frequency table.
@@ -25,6 +25,7 @@ LM-09 measures full-parameter SGD steps and checks output gradients on CPU.
 - [LM-14](experiments/lm14/) — Full-parameter gradient checks pass for LM-13. Sharing across 35 heads fails the loss or gradient threshold on every test window.
 - [LM-15](experiments/lm15/) — MLP channel removal and selective weight gradients. All four variants exceed 1% relative gradient error.
 - [LM-16 to LM-20](experiments/lm16-20/) — 112 small Transformer runs. Target frequency control improves all 16 pairs, below the prespecified practical threshold.
+- [LM-21](experiments/lm21/) — Bias-free output matrix control improves early tied-model loss, with no lasting gain at 1,024 steps. Frozen SmolLM2 shows lower tied gradient variance.
 
 Run `bash experiments/check_lm.sh` to check local Lean source hashes and
 recompute statistics from the recorded data. Each study includes its

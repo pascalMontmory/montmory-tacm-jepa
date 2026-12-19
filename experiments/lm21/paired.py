@@ -33,7 +33,7 @@ def diagnostic(model,pool,freq,m):
     return raw,new,energy,cross,gap
 
 
-def run(seed,arch,mode,pool,test,w):
+def run(seed,arch,mode,pool,test,w,steps=256):
     torch.manual_seed(seed)
     model = Decoder(256)
     model.head[0].bias = None
@@ -42,7 +42,7 @@ def run(seed,arch,mode,pool,test,w):
         model.head[0].weight = model.token.weight
     opt = torch.optim.AdamW(model.parameters(),lr=.003)
     start = time.perf_counter()
-    ids = torch.randint(len(pool),(256,8),generator=torch.Generator().manual_seed(seed+1000))
+    ids = torch.randint(len(pool),(steps,8),generator=torch.Generator().manual_seed(seed+1000))
     if mode=='matrix':
         freq = frequencies(pool)
         mean = freq.mean(0)
@@ -62,17 +62,18 @@ def run(seed,arch,mode,pool,test,w):
         if i%64==0:
             seconds += time.perf_counter()-start
             vals = validate(model,test)
-            stats = diagnostic(model,pool,freq,m) if i==256 and mode=='matrix' else ['']*5
+            stats = diagnostic(model,pool,freq,m) if i==steps and mode=='matrix' else ['']*5
             w.writerow([seed,arch,mode,i,seconds,*vals,*stats])
             start = time.perf_counter()
 
 
 if __name__=='__main__':
     torch.set_num_threads(1)
-    books,out,seed,shift = sys.argv[1:]
+    books,out,seed,shift = sys.argv[1:5]
+    steps = int(sys.argv[5]) if len(sys.argv)>5 else 256
     seed = int(seed)
     pool,test = corpus(books,int(shift))
-    order = [(a,m) for a in ('free','tied') for m in ('dense','matrix')]
+    order = [(a,m) for a in (('free','tied') if steps==256 else ('tied',)) for m in ('dense','matrix')]
     random.Random(seed+9000).shuffle(order)
     warm = Decoder(256)
     opt = torch.optim.AdamW(warm.parameters())
@@ -82,6 +83,6 @@ if __name__=='__main__':
         writer = csv.writer(f,lineterminator='\n')
         writer.writerow(['seed','arch','mode','step','seconds',*BOOKS,'raw','new','energy','cross','gap'])
         for arch,mode in order:
-            run(seed,arch,mode,pool,test,writer)
+            run(seed,arch,mode,pool,test,writer,steps)
             f.flush()
             print(seed,arch,mode,flush=True)
