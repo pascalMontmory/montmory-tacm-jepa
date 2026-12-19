@@ -2,15 +2,16 @@
 
 [French report and tables](README.md) · [Methods](docs/methods.md) · [Sources](literature/) · [Protocols](protocols/)
 
-## LM-01 to LM-04 · Autoregressive language modelling
+## LM-01 to LM-05 · Autoregressive language modelling
 
-Four CPU studies use a small character-level Transformer. Lean checks
+Five CPU studies use a small character-level Transformer. Lean checks
 estimator identities. The experiments do not establish gains for large models.
 
 - [LM-01](experiments/lm01/) — Persistent horizon sampling beats independent sampling in three of eight Shakespeare runs.
 - [LM-02](experiments/lm02/) — During training, the calibrated frequency prior beats a fixed weight of 0.9 on *Fantine* and loses on Shakespeare.
 - [LM-03](experiments/lm03/) — Stratifying windows by character rarity lowers estimated gradient noise at step 200 on average. Final test loss differences remain inconclusive.
 - [LM-04](experiments/lm04/) — All 16 pilots keep equal quotas. With 25% fewer training targets, mean loss increases beyond the chosen margin on both texts.
+- [LM-05](experiments/lm05/) — Histogram pairing beats uniform subsampling on gradient accuracy in 9 of 192 batches. Even optimal pairing with known gradients wins in only 66 batches.
 
 Run `bash experiments/check_lm.sh` to check local Lean source hashes and
 recompute statistics from the recorded data. Each study includes its

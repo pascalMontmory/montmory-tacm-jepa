@@ -249,3 +249,14 @@ du partage égal. Les 16 diagnostics restent dans ce régime. Arrêt de cette
 variante. Avant tout nouvel essai de quotas, vérifier sur l'entraînement
 que la répartition peut changer et quantifier le gain maximal face au coût
 du diagnostic. Rejeu des contrôles par `bash experiments/check_lm.sh`.
+
+## 2026-12-19 · LM-05, redondance avant calcul du gradient
+
+[Protocole, cinq résultats Lean et mesures](experiments/lm05/).
+L'appariement par histogrammes échoue aux quatre comparaisons principales.
+Une analyse complémentaire sur 192 lots établit que 126 ne permettent
+aucun gain strict de précision du gradient, même en optimisant les quatre
+paires après calcul des gradients. Les copies exactes injectées donnent
+une erreur nulle. Arrêt de cette réduction systématique. Prochaine question,
+mesurer la fréquence naturelle des copies exactes avant tout entraînement
+sur un corpus plus répétitif. Contrôles par `bash experiments/check_lm.sh`.
