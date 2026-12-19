@@ -1,0 +1,17 @@
+Lean (version 4.8.0, x86_64-unknown-linux-gnu, commit df668f00e6c0, Release)
+1844b10f220ad912d001673efd73a9266e4d6424
+84b89bdf9d121af932b6b756d176fbd88dd7fa4820c86cae654d6682c1116afb  PRNG/FiniteLaw.lean
+6da49fb65ed4543520e731427c39fd81be7b4cd6bb5d27c610c0eb9057128829  PRNG/FiniteKernel.lean
+96de5431db34357b072684843d16542d8d0bc1a808281289432308d61e21f47a  PRNG/LawOperations.lean
+e03919ab7260398f409cf7d6e309f3483af239054b16069cb9e6a73ad2c53fb9  PRNG/CertifiedControl.lean
+6be02f27f7332b78d8cd08b646ae1030f520d53cc166a8aefc05ecebb932ee9b  PRNG/PredictableControl.lean
+e76601bd3f46f532ad2a598a026c37c5494df14129e2494bb9d361d8adc26b31  Matrix.lean
+'LM21.entry_mean' depends on axioms: [propext, Quot.sound, Classical.choice]
+`#`-commands, such as '#print', are not allowed in 'Mathlib' [linter.hashCommand]
+'LM21.history_mean' depends on axioms: [propext, Quot.sound, Classical.choice]
+`#`-commands, such as '#print', are not allowed in 'Mathlib' [linter.hashCommand]
+'LM21.trace_delta' depends on axioms: [propext, Quot.sound, Classical.choice]
+`#`-commands, such as '#print', are not allowed in 'Mathlib' [linter.hashCommand]
+'LM21.gain_condition' depends on axioms: [propext, Classical.choice, Quot.sound]
+`#`-commands, such as '#print', are not allowed in 'Mathlib' [linter.hashCommand]
+exit=0
