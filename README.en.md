@@ -2,7 +2,7 @@
 
 [French report and tables](README.md) · [Methods](docs/methods.md) · [Sources](literature/) · [Protocols](protocols/)
 
-## LM-01 to LM-10 · Autoregressive language modelling
+## LM-01 to LM-11 · Autoregressive language modelling
 
 LM-01 through LM-06 use a small character-level Transformer. LM-07
 and LM-08 evaluate frozen SmolLM2-135M with a book-specific frequency table.
@@ -19,6 +19,7 @@ LM-09 measures full-parameter SGD steps and checks output gradients on CPU.
 - [LM-08 · language comparison](experiments/lm08/aligned/) — Larger memory gains in French on all ten pairs with consistent language labels. Tokenization and translation remain confounders.
 - [LM-09](experiments/lm09/) — Projecting only supervised positions reduces CPU step time with 128 targets out of 512. The study also tests a blockwise loss under full supervision.
 - [LM-10](experiments/lm10/) — Lean decoder and dependency graphs. Selecting final queries while keeping all keys and values reduced CPU forward and backward time by 2.53%, below the 5% threshold.
+- [LM-11](experiments/lm11/) — Key extrema certify no block removals. Dense controls identify 39.93% of visible scores removable under a 1% attention mass budget for blocks of 16.
 
 Run `bash experiments/check_lm.sh` to check local Lean source hashes and
 recompute statistics from the recorded data. Each study includes its

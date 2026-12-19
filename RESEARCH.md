@@ -316,3 +316,11 @@ si le contexte reste disponible. Sur un lot, le gain global de 2,53 %
 reste sous le seuil fixé. Retirer également les 384 premières sources
 induit une erreur relative de gradient de 18,98 %. La borne en variation
 totale contrôle chaque coordonnée à valeurs fixées.
+
+## 2026-12-19 · LM-11, borne préalable des scores
+
+[Preuves, graphe et résultats](experiments/lm11/). Sur quatre extraits,
+le majorant par extrêmes ne retire aucun bloc. À 1 % de masse et par
+blocs de 16, les poids exacts avec normalisateur partiel permettent
+38,39 % de retrait contre 39,93 % avec le normalisateur complet.
+Priorité à une borne préservant les corrélations entre coordonnées.
