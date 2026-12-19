@@ -2,11 +2,11 @@
 
 [French report and tables](README.md) · [Methods](docs/methods.md) · [Sources](literature/) · [Protocols](protocols/)
 
-## LM-01 to LM-08 · Autoregressive language modelling
+## LM-01 to LM-09 · Autoregressive language modelling
 
 LM-01 through LM-06 use a small character-level Transformer. LM-07
 and LM-08 evaluate frozen SmolLM2-135M with a book-specific frequency table.
-These inference results do not establish a training speedup.
+LM-09 measures full-parameter SGD steps and checks output gradients on CPU.
 
 - [LM-01](experiments/lm01/) — Persistent horizon sampling beats independent sampling in three of eight Shakespeare runs.
 - [LM-02](experiments/lm02/) — During training, the calibrated frequency prior beats a fixed weight of 0.9 on *Fantine* and loses on Shakespeare.
@@ -17,6 +17,7 @@ These inference results do not establish a training speedup.
 - [LM-07](experiments/lm07/) — Adaptive weighting misses its primary criterion. Simple probability interpolation lowers perplexity on all four initial excerpts and four disjoint book endings.
 - [LM-08](experiments/lm08/) — At up to 2,048 tokens of context, online memory lowers perplexity on three of four passages. The small loss on Holmes misses the stated criterion.
 - [LM-08 · language comparison](experiments/lm08/aligned/) — Larger memory gains in French on all ten pairs with consistent language labels. Tokenization and translation remain confounders.
+- [LM-09](experiments/lm09/) — Projecting only supervised positions reduces CPU step time with 128 targets out of 512. The study also tests a blockwise loss under full supervision.
 
 Run `bash experiments/check_lm.sh` to check local Lean source hashes and
 recompute statistics from the recorded data. Each study includes its

@@ -2,12 +2,12 @@
 
 [English](README.en.md) · [Audit mathématique](mathematical_audit/) · [Littérature](literature/) · [Protocoles](protocols/) · [Données](results/) · [Reproduction](README.en.md#reproduce)
 
-## LM-01 à LM-08 · Entraîner un modèle de langage hors JEPA
+## LM-01 à LM-09 · Entraîner un modèle de langage hors JEPA
 
 Les six premiers essais utilisent un petit Transformer par caractère.
-LM-07 et LM-08 évaluent SmolLM2-135M gelé sur huit ouvrages. Ces
-mesures portent sur la prédiction en lecture, sans gain établi
-d'entraînement.
+LM-07 et LM-08 évaluent SmolLM2-135M gelé sur huit ouvrages.
+[LM-09](experiments/lm09/) mesure le coût de pas SGD réels sur les
+134,5 millions de paramètres et compare les gradients de la tête de sortie.
 
 | Étude | Question | Résultat |
 |---|---|---|
@@ -20,6 +20,7 @@ d'entraînement.
 | [LM-07](experiments/lm07/) | Peut-on adapter un modèle gelé au livre en cours ? | Le poids adaptatif échoue au critère principal. Le mélange simple bat le modèle brut sur les quatre textes. |
 | [LM-08](experiments/lm08/) | Une mémoire en ligne aide-t-elle avec un contexte plus long ? | Avec 2 048 tokens, trois gains sur quatre face au modèle brut. La légère perte sur Holmes fait échouer le critère. |
 | [LM-08 · langues](experiments/lm08/aligned/) | À contenu aligné, le gain dépend-il de la langue ? | Gain plus fort en français sur les dix paires aux indications de langue cohérentes. |
+| [LM-09](experiments/lm09/) | Éviter les scores sans cible dans la perte ? | Sur CPU, la sélection accélère le pas complet avec 128 cibles sur 512. |
 
 Depuis la racine, `bash experiments/check_lm.sh` vérifie les empreintes des
 sources Lean locales et recalcule les statistiques sans réentraînement.

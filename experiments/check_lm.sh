@@ -3,7 +3,7 @@
 set -euo pipefail
 cd "$(dirname "$0")"
 export OMP_NUM_THREADS=1 MKL_NUM_THREADS=1 OPENBLAS_NUM_THREADS=1
-for d in lm01 lm02 lm03 lm04 lm05 lm06 lm07 lm08; do
+for d in lm01 lm02 lm03 lm04 lm05 lm06 lm07 lm08 lm09; do
   (cd "$d"; sha256sum --check <(grep -E '  [[:alnum:]]+\.lean$' lean.log))
 done
 python lm01/check.py lm01/raw.csv
@@ -19,3 +19,4 @@ python lm07/tail_check.py lm07/results
 python lm08/check.py lm08/results
 python lm08/check_controls.py lm08/results
 python lm08/aligned/check.py lm08/aligned
+python lm09/check.py lm09/results

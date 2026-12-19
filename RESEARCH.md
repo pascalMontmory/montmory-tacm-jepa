@@ -297,3 +297,13 @@ sur des passages alignés. Contrôles par `bash experiments/check_lm.sh`.
 favorise le français dans onze des douze paires selon les étiquettes
 fournies, et dans les dix paires retenues après contrôle des langues.
 Séparer modèle, tokenizer et sens de traduction demande d'autres essais.
+
+## 2026-12-19 · LM-09, entraînement complet et projection sélective
+
+[Mesures, cinq preuves Lean et code](experiments/lm09/). À masque constant
+de 128 cibles sur 512, le temps médian du pas SGD baisse de 14,1 % puis
+17,1 % en ordre inverse. Pic RSS légèrement supérieur pour la sélection.
+Le calcul par blocs en supervision complète ne confirme pas le seuil de
+5 % dans les deux séries. Contrôles par `bash experiments/check_lm.sh`.
+Prochaine question, mesurer le point où le coût de sélection dépasse
+l'économie de projection en faisant varier la fraction supervisée.

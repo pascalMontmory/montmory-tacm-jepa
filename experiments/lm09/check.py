@@ -25,15 +25,30 @@ def unit():
             for x,z in zip(got, base):
                 torch.testing.assert_close(x,z)
             assert not got[1][y==-100].count_nonzero()
-    print('Irregular mask, partial block, upstream scaling, float64 and float32 OK')
+    # Finite differences on both inputs, without relying on dense CE backward.
+    h = torch.randn(5, 3, dtype=torch.float64, requires_grad=True)
+    w = torch.randn(7, 3, dtype=torch.float64, requires_grad=True)
+    targets = torch.tensor([2,-100,4,-100,6])
+    assert torch.autograd.gradcheck(
+        lambda a,b: objective(a,b,targets,'block',chunk=2), (h,w))
+    print('Finite differences, irregular mask, partial block, scaling and precisions OK')
 
 
-def report(folder):
-    with open(folder/'steps.csv') as f:
+def report(folder, name):
+    print(name)
+    with open(folder/name) as f:
         steps = list(csv.DictReader(f))
     with open(folder/'gradients.csv') as f:
         grads = list(csv.DictReader(f))
     assert len(steps)==30
+    if name=='reverse.csv':
+        with open(folder/'steps.csv') as f:
+            primary = list(csv.DictReader(f))
+        def key(r):
+            return r['active'],r['mode'],r['step']
+        assert [key(r)[:2] for r in steps] == [key(r)[:2] for r in reversed(primary)]
+        by_key = {key(r):float(r['loss']) for r in primary}
+        assert all(abs(float(r['loss'])-by_key[key(r)]) <= .00001 for r in steps)
     def subset(rows,n,m):
         return [r for r in rows if int(r['active'])==n and r['mode']==m]
     for n in (128,512):
@@ -63,4 +78,5 @@ def report(folder):
 if __name__ == '__main__':
     torch.set_num_threads(1)
     unit()
-    report(Path(sys.argv[1]))
+    for name in ('steps.csv','reverse.csv'):
+        report(Path(sys.argv[1]),name)

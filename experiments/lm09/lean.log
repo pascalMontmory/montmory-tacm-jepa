@@ -1,0 +1,17 @@
+Lean (version 4.8.0, x86_64-unknown-linux-gnu, commit df668f00e6c0, Release)
+1844b10f220ad912d001673efd73a9266e4d6424
+84b89bdf9d121af932b6b756d176fbd88dd7fa4820c86cae654d6682c1116afb  PRNG/FiniteLaw.lean
+6da49fb65ed4543520e731427c39fd81be7b4cd6bb5d27c610c0eb9057128829  PRNG/FiniteKernel.lean
+96de5431db34357b072684843d16542d8d0bc1a808281289432308d61e21f47a  PRNG/LawOperations.lean
+868ee69f64e4f39a4f33be8b1aa6d31b190779d135e7ed8abfa9a6ad6ac2bb59  Head.lean
+'gather_rows' depends on axioms: [propext, Quot.sound, Classical.choice]
+`#`-commands, such as '#print', are not allowed in 'Mathlib' [linter.hashCommand]
+'split_loss' depends on axioms: [propext, Quot.sound, Classical.choice]
+`#`-commands, such as '#print', are not allowed in 'Mathlib' [linter.hashCommand]
+'cross_entropy_derivative' depends on axioms: [propext, Quot.sound, Classical.choice]
+`#`-commands, such as '#print', are not allowed in 'Mathlib' [linter.hashCommand]
+'softmax_delta' depends on axioms: [propext, Quot.sound, Classical.choice]
+`#`-commands, such as '#print', are not allowed in 'Mathlib' [linter.hashCommand]
+'logits_saved' does not depend on any axioms
+`#`-commands, such as '#print', are not allowed in 'Mathlib' [linter.hashCommand]
+exit=0
