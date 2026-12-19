@@ -2,7 +2,7 @@
 
 [French report and tables](README.md) · [Methods](docs/methods.md) · [Sources](literature/) · [Protocols](protocols/)
 
-## LM-01 to LM-12 · Autoregressive language modelling
+## LM-01 to LM-13 · Autoregressive language modelling
 
 LM-01 through LM-06 use a small character-level Transformer. LM-07
 and LM-08 evaluate frozen SmolLM2-135M with a book-specific frequency table.
@@ -21,6 +21,7 @@ LM-09 measures full-parameter SGD steps and checks output gradients on CPU.
 - [LM-10](experiments/lm10/) — Lean decoder and dependency graphs. Selecting final queries while keeping all keys and values reduced CPU forward and backward time by 2.53%, below the 5% threshold.
 - [LM-11](experiments/lm11/) — Key extrema certify no block removals. Dense controls identify 39.93% of visible scores removable under a 1% attention mass budget for blocks of 16.
 - [LM-12](experiments/lm12/) — Rank-48 PCA screens 15.90% of visible scores at 1% mass. Filtering costs more multiplications than it saves.
+- [LM-13](experiments/lm13/) — Sharing prefix values on two heads saves 5.45% of local QK and AV products with under 1% relative output error on each of four adjacent windows.
 
 Run `bash experiments/check_lm.sh` to check local Lean source hashes and
 recompute statistics from the recorded data. Each study includes its

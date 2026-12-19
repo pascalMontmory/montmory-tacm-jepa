@@ -1,0 +1,74 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="650" height="463" viewBox="0 0 650 463">
+<title>Erreur relative des sorties par tête pour des groupes de deux</title>
+<rect width="650" height="463" fill="#f3f7fa"/>
+<g font-family="sans-serif" text-anchor="middle" fill="#142e49">
+<text x="325" y="31" font-size="20" font-weight="bold">Erreur relative par tête · groupes de deux</text>
+<text x="325" y="57" font-size="14">Bloc 30 · quatre extraits réunis · norme L2</text>
+<text x="45" y="92" font-size="15">Tête</text>
+<text x="168" y="92" font-size="15">Partage complet</text>
+<text x="348" y="92" font-size="15">Masse exacte</text>
+<text x="539" y="92" font-size="15">Minimum à masse fixe</text>
+<text x="45" y="125">0</text>
+<rect x="83" y="103" width="170" height="34" rx="4" fill="#5f7d97"/>
+<text x="168" y="125" fill="white">19,79 %</text>
+<rect x="263" y="103" width="170" height="34" rx="4" fill="#a8bec9"/>
+<text x="348" y="125" fill="#102434">4,49 %</text>
+<rect x="454" y="103" width="170" height="34" rx="4" fill="#bacdd6"/>
+<text x="539" y="125" fill="#102434">2,43 %</text>
+<text x="45" y="164">1</text>
+<rect x="83" y="142" width="170" height="34" rx="4" fill="#819caf"/>
+<text x="168" y="164" fill="#102434">11,24 %</text>
+<rect x="263" y="142" width="170" height="34" rx="4" fill="#c5d7dd"/>
+<text x="348" y="164" fill="#102434">1,47 %</text>
+<rect x="454" y="142" width="170" height="34" rx="4" fill="#d4e4e8"/>
+<text x="539" y="164" fill="#102434">0,52 %</text>
+<text x="45" y="203">2</text>
+<rect x="83" y="181" width="170" height="34" rx="4" fill="#395c7e"/>
+<text x="168" y="203" fill="white">31,80 %</text>
+<rect x="263" y="181" width="170" height="34" rx="4" fill="#87a1b3"/>
+<text x="348" y="203" fill="#102434">10,00 %</text>
+<rect x="454" y="181" width="170" height="34" rx="4" fill="#a1b8c5"/>
+<text x="539" y="203" fill="#102434">5,45 %</text>
+<text x="45" y="242">3</text>
+<rect x="83" y="220" width="170" height="34" rx="4" fill="#a8beca"/>
+<text x="168" y="242" fill="#102434">4,45 %</text>
+<rect x="263" y="220" width="170" height="34" rx="4" fill="#c2d4db"/>
+<text x="348" y="242" fill="#102434">1,69 %</text>
+<rect x="454" y="220" width="170" height="34" rx="4" fill="#d1e1e5"/>
+<text x="539" y="242" fill="#102434">0,69 %</text>
+<text x="45" y="281">4</text>
+<rect x="83" y="259" width="170" height="34" rx="4" fill="#afc4ce"/>
+<text x="168" y="281" fill="#102434">3,62 %</text>
+<rect x="263" y="259" width="170" height="34" rx="4" fill="#cedfe3"/>
+<text x="348" y="281" fill="#102434">0,84 %</text>
+<rect x="454" y="259" width="170" height="34" rx="4" fill="#d6e6e9"/>
+<text x="539" y="281" fill="#102434">0,42 %</text>
+<text x="45" y="320">5</text>
+<rect x="83" y="298" width="170" height="34" rx="4" fill="#496b89"/>
+<text x="168" y="320" fill="white">26,30 %</text>
+<rect x="263" y="298" width="170" height="34" rx="4" fill="#5e7c97"/>
+<text x="348" y="320" fill="white">20,10 %</text>
+<rect x="454" y="298" width="170" height="34" rx="4" fill="#7692a7"/>
+<text x="539" y="320" fill="#102434">13,72 %</text>
+<text x="45" y="359">6</text>
+<rect x="83" y="337" width="170" height="34" rx="4" fill="#68859e"/>
+<text x="168" y="359" fill="white">17,26 %</text>
+<rect x="263" y="337" width="170" height="34" rx="4" fill="#97afbe"/>
+<text x="348" y="359" fill="#102434">7,02 %</text>
+<rect x="454" y="337" width="170" height="34" rx="4" fill="#afc4ce"/>
+<text x="539" y="359" fill="#102434">3,60 %</text>
+<text x="45" y="398">7</text>
+<rect x="83" y="376" width="170" height="34" rx="4" fill="#1f456c"/>
+<text x="168" y="398" fill="white">42,01 %</text>
+<rect x="263" y="376" width="170" height="34" rx="4" fill="#4d6e8c"/>
+<text x="348" y="398" fill="white">24,97 %</text>
+<rect x="454" y="376" width="170" height="34" rx="4" fill="#7c97ab"/>
+<text x="539" y="398" fill="#102434">12,39 %</text>
+<text x="45" y="437">8</text>
+<rect x="83" y="415" width="170" height="34" rx="4" fill="#113962"/>
+<text x="168" y="437" fill="white">47,74 %</text>
+<rect x="263" y="415" width="170" height="34" rx="4" fill="#3a5d7e"/>
+<text x="348" y="437" fill="white">31,64 %</text>
+<rect x="454" y="415" width="170" height="34" rx="4" fill="#6e8aa2"/>
+<text x="539" y="437" fill="white">15,77 %</text>
+</g></svg>

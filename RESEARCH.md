@@ -332,3 +332,11 @@ l'ACP retire 15,90 % des scores contre 9,22 % avec les premiers canaux.
 Le calcul par paire coûte davantage que le retrait. Une réutilisation
 idéale des produits partiels avec préparation gratuite ne dégagerait
 que 2,75 % d'économie sur les multiplications des scores.
+
+## 2026-12-19 · LM-13, variance conditionnelle et partage des valeurs
+
+[Preuves et mesures](experiments/lm13/). Partager le préfixe par paires
+sur les neuf têtes donne 17,40 % d’erreur relative. Conserver les masses
+et limiter le partage aux têtes 3 et 4 donne entre 0,63 % et 0,98 % sur
+quatre fenêtres adjacentes. Le compte de produits évités reste à 5,45 %
+dans l’attention étudiée. Prochaine vérification utile, mesurer les gradients.
