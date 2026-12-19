@@ -1,0 +1,13 @@
+Lean (version 4.8.0, x86_64-unknown-linux-gnu, commit df668f00e6c0, Release)
+1844b10f220ad912d001673efd73a9266e4d6424
+84b89bdf9d121af932b6b756d176fbd88dd7fa4820c86cae654d6682c1116afb  PRNG/FiniteLaw.lean
+2d26ba633555077612f4b53f6d6d3a46ccdc4f3688f2a8cce652308a31012a5d  Online.lean
+'predictive_ratio' depends on axioms: [propext, Classical.choice, Quot.sound]
+`#`-commands, such as '#print', are not allowed in 'Mathlib' [linter.hashCommand]
+'effective_weight' depends on axioms: [propext, Quot.sound, Classical.choice]
+`#`-commands, such as '#print', are not allowed in 'Mathlib' [linter.hashCommand]
+'telescope' depends on axioms: [propext, Classical.choice, Quot.sound]
+`#`-commands, such as '#print', are not allowed in 'Mathlib' [linter.hashCommand]
+'regret' depends on axioms: [propext, Classical.choice, Quot.sound]
+`#`-commands, such as '#print', are not allowed in 'Mathlib' [linter.hashCommand]
+exit=0
