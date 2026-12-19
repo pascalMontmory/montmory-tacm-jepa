@@ -2,12 +2,12 @@
 
 [English](README.en.md) · [Audit mathématique](mathematical_audit/) · [Littérature](literature/) · [Protocoles](protocols/) · [Données](results/) · [Reproduction](README.en.md#reproduce)
 
-## LM-01 à LM-07 · Entraîner un modèle de langage hors JEPA
+## LM-01 à LM-08 · Entraîner un modèle de langage hors JEPA
 
 Les six premiers essais utilisent un petit Transformer par caractère.
-LM-07 évalue SmolLM2-135M gelé sur quatre ouvrages. Le mélange des
-probabilités avec les fréquences du même livre améliore la perplexité
-sur les quatre extraits de fin. Aucun gain d'entraînement établi.
+LM-07 et LM-08 évaluent SmolLM2-135M gelé sur huit ouvrages. Ces
+mesures portent sur la prédiction en lecture, sans gain établi
+d'entraînement.
 
 | Étude | Question | Résultat |
 |---|---|---|
@@ -18,6 +18,7 @@ sur les quatre extraits de fin. Aucun gain d'entraînement établi.
 | [LM-05](experiments/lm05/) | Une fenêtre peut-elle remplacer sa voisine ? | Les histogrammes battent le tirage de douze fenêtres sur 9 des 192 lots pour la précision du gradient. |
 | [LM-06](experiments/lm06/) | Ajuster le poids des fréquences selon le contexte ? | Gain face au poids fixe dans 32 paires sur 32. La correction après entraînement en retrouve la majeure partie. |
 | [LM-07](experiments/lm07/) | Peut-on adapter un modèle gelé au livre en cours ? | Le poids adaptatif échoue au critère principal. Le mélange simple bat le modèle brut sur les quatre textes. |
+| [LM-08](experiments/lm08/) | Une mémoire en ligne aide-t-elle avec un contexte plus long ? | Avec 2 048 tokens, trois gains sur quatre face au modèle brut. La légère perte sur Holmes fait échouer le critère. |
 
 Depuis la racine, `bash experiments/check_lm.sh` vérifie les empreintes des
 sources Lean locales et recalcule les statistiques sans réentraînement.

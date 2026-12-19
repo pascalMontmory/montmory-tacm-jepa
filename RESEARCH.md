@@ -282,3 +282,11 @@ utilise les 80 % initiaux du même texte. Le modèle reçoit des contextes
 courts. Contrôles par `bash experiments/check_lm.sh`. Prochaine obligation,
 comparer le mélange à un modèle doté d'un contexte plus long sur de
 nouveaux ouvrages, avec un budget de mémoire et de latence explicite.
+
+## 2026-12-19 · LM-08, mémoire en ligne et fenêtres de contexte
+
+[Protocole, mesures et cinq preuves Lean](experiments/lm08/). Trois gains
+sur quatre face au réseau brut à contexte long. Le contrôle restreint à
+l'historique du réseau perd presque tout le gain observé sur Dumas et
+Descartes. Distinguer effet de langue, tokenisation et composition du corpus
+sur des passages alignés. Contrôles par `bash experiments/check_lm.sh`.

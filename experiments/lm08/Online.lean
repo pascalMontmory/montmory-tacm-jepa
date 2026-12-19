@@ -51,3 +51,22 @@ theorem regret (L : Fin 6 → ℝ) (h : ∀ i, 0 < L i) (j : Fin 6) :
 #print axioms effective_weight
 #print axioms telescope
 #print axioms regret
+
+-- Combine the path identity and the log bound, including the initial
+-- normalization of the six experts, for any positive prefix likelihoods.
+theorem path_regret (L : ℕ → Fin 6 → ℝ)
+    (init : ∀ i, L 0 i = 1) (pos : ∀ n i, 0 < L n i)
+    (n : ℕ) (j : Fin 6) :
+    -Real.log (pathProb (fun t => evidence (fun i => L t i / 6)) n) ≤
+      -Real.log (L n j) + Real.log 6 := by
+  have one : evidence (fun i => L 0 i / 6) = 1 := by
+    norm_num [evidence, init]
+  have hp (t : ℕ) : 0 < evidence (fun i => L t i / 6) := by
+    have low : L t j / 6 ≤ evidence (fun i => L t i / 6) :=
+      Finset.single_le_sum (f := fun i => L t i / 6)
+        (fun i _ => div_nonneg (pos t i).le (by norm_num)) (Finset.mem_univ j)
+    exact lt_of_lt_of_le (div_pos (pos t j) (by norm_num)) low
+  rw [telescope _ one hp]
+  exact regret (L n) (pos n) j
+
+#print axioms path_regret

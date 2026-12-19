@@ -44,7 +44,7 @@ def analyze(book, span, name, p, q, recorded):
     regret = ll.max(axis=1)-cumulative
     assert regret.max() <= math.log(6)+1e-8 and regret.min() >= -1e-8
     raw = np.log(p)
-    after = np.arange(N)%2048 >= 256
+    after = np.arange(len(p))%2048 >= 256
     def gain(x):
         return 100*(1-np.exp(x.mean()))
     return [book,span,name,math.exp(-raw.mean()),math.exp(-mixed.mean()),
