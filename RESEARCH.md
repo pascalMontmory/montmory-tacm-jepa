@@ -260,3 +260,14 @@ paires après calcul des gradients. Les copies exactes injectées donnent
 une erreur nulle. Arrêt de cette réduction systématique. Prochaine question,
 mesurer la fréquence naturelle des copies exactes avant tout entraînement
 sur un corpus plus répétitif. Contrôles par `bash experiments/check_lm.sh`.
+
+## 2026-12-19 · LM-06, calibration conditionnelle et réplication
+
+[Étude, preuves et données](experiments/lm06/). Les quatre contrastes
+passent sur Shakespeare et Fantine. La réplication sur Alice et Jules Verne
+en valide trois sur quatre. Les 32 paires favorisent la calibration
+conditionnelle face au poids fixe, mais le contrôle en inférence retrouve
+la majeure partie du gain. Vérifier par `bash experiments/check_lm.sh`.
+Prochaine question, comparer à budget de calibration identique le réglage
+des scores finaux du réseau gelé et celui de la table seule, sur des textes
+nouveaux. Ne pas attribuer le gain actuel à l'optimisation du Transformer.

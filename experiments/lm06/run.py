@@ -1,4 +1,5 @@
 import csv
+import hashlib
 import random
 import sys
 from pathlib import Path
@@ -8,10 +9,28 @@ import torch
 from torch.nn.functional import cross_entropy
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[2]))
-from experiments.lm02.run import Decoder, T, corpus, counts, frequencies, prior, contexts, logits
+from experiments.lm02.run import Decoder, T, corpus as original_corpus, counts, frequencies, prior, contexts, logits
 
 MODES = ('backoff', 'global', 'count', 'adaptive')
 GRID = sorted(range(10, 31), key=lambda k: (abs(k-20), k))
+
+
+BOOKS = {
+    'en': '01b38ea4c710a84bc18d0bd41271a5a1a92b94e97b2812f4dece97d4a694725e',
+    'fr': 'bd89ef4c406ae063a1eeba2ec0689532e8c83ecfb1fce742cdd22bc47cb888da',
+}
+
+
+def corpus(lang, path):
+    raw = Path(path).read_bytes()
+    if hashlib.sha256(raw).hexdigest() != BOOKS[lang]:
+        return original_corpus(lang, path)
+    text = raw.decode().replace('\r\n', '\n')
+    text = text.split('*** START OF')[1].split('\n', 1)[1].split('*** END OF')[0]
+    a, b = len(text)*8//10, len(text)*9//10
+    vocab = {c: i for i, c in enumerate(sorted(set(text[:a])))}
+    x = torch.tensor([vocab.get(c, len(vocab)) for c in text])
+    return len(vocab)+1, x[:a], x[a:b], x[b:]
 
 
 def groups(n, table):
