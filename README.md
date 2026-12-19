@@ -2,7 +2,7 @@
 
 [English](README.en.md) · [Audit mathématique](mathematical_audit/) · [Littérature](literature/) · [Protocoles](protocols/) · [Données](results/) · [Reproduction](README.en.md#reproduce)
 
-## LM-01 à LM-11 · Entraîner un modèle de langage hors JEPA
+## LM-01 à LM-12 · Entraîner un modèle de langage hors JEPA
 
 Les six premiers essais utilisent un petit Transformer par caractère.
 LM-07 et LM-08 évaluent SmolLM2-135M gelé sur huit ouvrages.
@@ -23,6 +23,7 @@ LM-07 et LM-08 évaluent SmolLM2-135M gelé sur huit ouvrages.
 | [LM-09](experiments/lm09/) | Éviter les scores sans cible dans la perte ? | Sur CPU, la sélection accélère le pas complet avec 128 cibles sur 512. |
 | [LM-10](experiments/lm10/) | Quelles requêtes du Transformer peut-on éviter ? | [Décodeur Lean](experiments/lm10/Decoder.lean) et [graphes](experiments/lm10/Graph.md). Gain CPU global de 2,53 %, sous le seuil de 5 %. |
 | [LM-11](experiments/lm11/) | Peut-on éviter les scores à partir des extrêmes des clés ? | Aucun bloc écarté malgré 39,93 % de scores théoriquement supprimables après calcul dense à 1 % de masse. |
+| [LM-12](experiments/lm12/) | Les corrélations entre canaux améliorent-elles le filtrage ? | À 1 % de masse, 15,90 % des scores écartés au rang 48. Le filtre coûte davantage que les produits économisés. |
 
 Depuis la racine, `bash experiments/check_lm.sh` vérifie les empreintes des
 sources Lean locales et recalcule les statistiques sans réentraînement.

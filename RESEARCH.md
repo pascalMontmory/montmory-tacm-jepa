@@ -324,3 +324,11 @@ le majorant par extrêmes ne retire aucun bloc. À 1 % de masse et par
 blocs de 16, les poids exacts avec normalisateur partiel permettent
 38,39 % de retrait contre 39,93 % avec le normalisateur complet.
 Priorité à une borne préservant les corrélations entre coordonnées.
+
+## 2026-12-19 · LM-12, corrélations entre canaux
+
+[Preuves et résultats](experiments/lm12/). Au rang 48 et à 1 % de masse,
+l'ACP retire 15,90 % des scores contre 9,22 % avec les premiers canaux.
+Le calcul par paire coûte davantage que le retrait. Une réutilisation
+idéale des produits partiels avec préparation gratuite ne dégagerait
+que 2,75 % d'économie sur les multiplications des scores.
