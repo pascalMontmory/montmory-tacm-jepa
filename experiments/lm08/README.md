@@ -1,5 +1,7 @@
 # LM-08 · Une mémoire en ligne aide-t-elle encore avec un contexte long ?
 
+[Complément anglais-français sur douze passages alignés](aligned/)
+
 **Décision du 19 décembre 2026.** Le critère principal échoue sur Sherlock
 Holmes. À 2 048 tokens, la mémoire en ligne améliore la perplexité face
 au réseau brut sur trois extraits sur quatre. La contribution propre du

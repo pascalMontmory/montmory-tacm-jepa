@@ -16,6 +16,7 @@ These inference results do not establish a training speedup.
 - [LM-06](experiments/lm06/) — Conditional calibration beats the fixed prior in 32 of 32 pairs. Most of the gain survives without retraining. The comparison with a global weight is inconclusive on Jules Verne.
 - [LM-07](experiments/lm07/) — Adaptive weighting misses its primary criterion. Simple probability interpolation lowers perplexity on all four initial excerpts and four disjoint book endings.
 - [LM-08](experiments/lm08/) — At up to 2,048 tokens of context, online memory lowers perplexity on three of four passages. The small loss on Holmes misses the stated criterion.
+- [LM-08 · language comparison](experiments/lm08/aligned/) — Larger memory gains in French on all ten pairs with consistent language labels. Tokenization and translation remain confounders.
 
 Run `bash experiments/check_lm.sh` to check local Lean source hashes and
 recompute statistics from the recorded data. Each study includes its

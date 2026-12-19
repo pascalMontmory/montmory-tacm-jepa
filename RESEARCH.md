@@ -290,3 +290,10 @@ sur quatre face au réseau brut à contexte long. Le contrôle restreint à
 l'historique du réseau perd presque tout le gain observé sur Dumas et
 Descartes. Distinguer effet de langue, tokenisation et composition du corpus
 sur des passages alignés. Contrôles par `bash experiments/check_lm.sh`.
+
+## 2026-12-19 · Complément bilingue de LM-08
+
+[Douze paires OPUS Books](experiments/lm08/aligned/). Le gain relatif
+favorise le français dans onze des douze paires selon les étiquettes
+fournies, et dans les dix paires retenues après contrôle des langues.
+Séparer modèle, tokenizer et sens de traduction demande d'autres essais.

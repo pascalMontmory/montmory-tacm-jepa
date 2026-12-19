@@ -18,3 +18,4 @@ python lm07/check.py lm07/results
 python lm07/tail_check.py lm07/results
 python lm08/check.py lm08/results
 python lm08/check_controls.py lm08/results
+python lm08/aligned/check.py lm08/aligned

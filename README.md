@@ -19,6 +19,7 @@ d'entraînement.
 | [LM-06](experiments/lm06/) | Ajuster le poids des fréquences selon le contexte ? | Gain face au poids fixe dans 32 paires sur 32. La correction après entraînement en retrouve la majeure partie. |
 | [LM-07](experiments/lm07/) | Peut-on adapter un modèle gelé au livre en cours ? | Le poids adaptatif échoue au critère principal. Le mélange simple bat le modèle brut sur les quatre textes. |
 | [LM-08](experiments/lm08/) | Une mémoire en ligne aide-t-elle avec un contexte plus long ? | Avec 2 048 tokens, trois gains sur quatre face au modèle brut. La légère perte sur Holmes fait échouer le critère. |
+| [LM-08 · langues](experiments/lm08/aligned/) | À contenu aligné, le gain dépend-il de la langue ? | Gain plus fort en français sur les dix paires aux indications de langue cohérentes. |
 
 Depuis la racine, `bash experiments/check_lm.sh` vérifie les empreintes des
 sources Lean locales et recalcule les statistiques sans réentraînement.
