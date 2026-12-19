@@ -381,3 +381,12 @@ mais 8 fois sur 16 face au fixe. L'extinction progressive ne dépasse
 pas le fixe en moyenne. Sur deux nouvelles populations de SmolLM2 à
 poids fixes, les coefficients de LM-21 réduisent la variance du gradient
 de la matrice partagée de 21,42 % et 18,56 %.
+
+## 2026-12-19 · LM-23 et LM-24, temps égal et ajustement réel
+
+[LM-23](experiments/lm23/) compare les corrections à temps CPU égal.
+Le fixe gagne 7 paires sur 8 à deux secondes dans chacune des séries.
+À quatre secondes, les deux corrections gagnent chacune 10 paires sur 16.
+[LM-24](experiments/lm24/) applique la correction à SmolLM2-135M pendant
+douze pas SGD sur tous les paramètres. Les deux passages donnent des
+écarts de signes opposés. Aucun des critères principaux n'est atteint.

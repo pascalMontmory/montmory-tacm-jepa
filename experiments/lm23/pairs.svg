@@ -1,0 +1,108 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="780" height="420" viewBox="0 0 780 420">
+<title>LM-23 · gain contre le témoin dense par paire</title>
+<rect width="780" height="420" fill="#f3f7fa"/>
+<g font-family="sans-serif" fill="#14374a" text-anchor="middle" font-size="14">
+<text x="390" y="32" font-size="21">Gain à temps CPU égal · petit Transformer</text>
+<text x="390" y="58" font-size="14">Un point par graine, un losange par moyenne · à droite de zéro, la correction améliore la perte</text>
+<path d="M215.64705882352942 78v272" stroke="#ccdae3" stroke-dasharray="4 3"/>
+<text x="215.64705882352942" y="372" font-size="12">-0,04</text>
+<path d="M280.94117647058823 78v272" stroke="#ccdae3" stroke-dasharray="4 3"/>
+<text x="280.94117647058823" y="372" font-size="12">-0,02</text>
+<path d="M346.2352941176471 78v272" stroke="#15374a" stroke-dasharray="4 3"/>
+<text x="346.2352941176471" y="372" font-size="12">0,00</text>
+<path d="M378.88235294117646 78v272" stroke="#b95728" stroke-dasharray="4 3"/>
+<text x="378.88235294117646" y="372" font-size="12">0,01</text>
+<path d="M411.52941176470586 78v272" stroke="#ccdae3" stroke-dasharray="4 3"/>
+<text x="411.52941176470586" y="372" font-size="12">0,02</text>
+<path d="M476.8235294117647 78v272" stroke="#ccdae3" stroke-dasharray="4 3"/>
+<text x="476.8235294117647" y="372" font-size="12">0,04</text>
+<path d="M542.1176470588235 78v272" stroke="#ccdae3" stroke-dasharray="4 3"/>
+<text x="542.1176470588235" y="372" font-size="12">0,06</text>
+<path d="M607.4117647058824 78v272" stroke="#ccdae3" stroke-dasharray="4 3"/>
+<text x="607.4117647058824" y="372" font-size="12">0,08</text>
+<path d="M672.7058823529412 78v272" stroke="#ccdae3" stroke-dasharray="4 3"/>
+<text x="672.7058823529412" y="372" font-size="12">0,10</text>
+<path d="M738.0 78v272" stroke="#ccdae3" stroke-dasharray="4 3"/>
+<text x="738.0" y="372" font-size="12">0,12</text>
+<text x="84" y="98" font-size="14">S1 · 2 s · fixe</text>
+<circle cx="490.36" cy="86" r="3.6" fill="#146e65" opacity="0.72"/>
+<circle cx="408.43" cy="88" r="3.6" fill="#146e65" opacity="0.72"/>
+<circle cx="366.49" cy="90" r="3.6" fill="#146e65" opacity="0.72"/>
+<circle cx="384.80" cy="92" r="3.6" fill="#146e65" opacity="0.72"/>
+<circle cx="285.61" cy="94" r="3.6" fill="#146e65" opacity="0.72"/>
+<circle cx="412.77" cy="96" r="3.6" fill="#146e65" opacity="0.72"/>
+<circle cx="473.28" cy="98" r="3.6" fill="#146e65" opacity="0.72"/>
+<circle cx="479.57" cy="100" r="3.6" fill="#146e65" opacity="0.72"/>
+<path d="M412.66 85l7 8 -7 8 -7 -8Z" fill="#146e65" stroke="white"/>
+<text x="84" y="132" font-size="14">S1 · 2 s · adaptatif</text>
+<circle cx="474.43" cy="120" r="3.6" fill="#4c5398" opacity="0.72"/>
+<circle cx="413.19" cy="122" r="3.6" fill="#4c5398" opacity="0.72"/>
+<circle cx="351.10" cy="124" r="3.6" fill="#4c5398" opacity="0.72"/>
+<circle cx="326.89" cy="126" r="3.6" fill="#4c5398" opacity="0.72"/>
+<circle cx="368.80" cy="128" r="3.6" fill="#4c5398" opacity="0.72"/>
+<circle cx="496.40" cy="130" r="3.6" fill="#4c5398" opacity="0.72"/>
+<circle cx="354.95" cy="132" r="3.6" fill="#4c5398" opacity="0.72"/>
+<circle cx="371.35" cy="134" r="3.6" fill="#4c5398" opacity="0.72"/>
+<path d="M394.64 119l7 8 -7 8 -7 -8Z" fill="#4c5398" stroke="white"/>
+<text x="84" y="166" font-size="14">S1 · 4 s · fixe</text>
+<circle cx="545.59" cy="154" r="3.6" fill="#146e65" opacity="0.72"/>
+<circle cx="366.45" cy="156" r="3.6" fill="#146e65" opacity="0.72"/>
+<circle cx="287.17" cy="158" r="3.6" fill="#146e65" opacity="0.72"/>
+<circle cx="196.03" cy="160" r="3.6" fill="#146e65" opacity="0.72"/>
+<circle cx="410.04" cy="162" r="3.6" fill="#146e65" opacity="0.72"/>
+<circle cx="372.98" cy="164" r="3.6" fill="#146e65" opacity="0.72"/>
+<circle cx="544.29" cy="166" r="3.6" fill="#146e65" opacity="0.72"/>
+<circle cx="549.77" cy="168" r="3.6" fill="#146e65" opacity="0.72"/>
+<path d="M409.04 153l7 8 -7 8 -7 -8Z" fill="#146e65" stroke="white"/>
+<text x="84" y="200" font-size="14">S1 · 4 s · adaptatif</text>
+<circle cx="444.09" cy="188" r="3.6" fill="#4c5398" opacity="0.72"/>
+<circle cx="343.88" cy="190" r="3.6" fill="#4c5398" opacity="0.72"/>
+<circle cx="323.14" cy="192" r="3.6" fill="#4c5398" opacity="0.72"/>
+<circle cx="206.87" cy="194" r="3.6" fill="#4c5398" opacity="0.72"/>
+<circle cx="411.94" cy="196" r="3.6" fill="#4c5398" opacity="0.72"/>
+<circle cx="455.19" cy="198" r="3.6" fill="#4c5398" opacity="0.72"/>
+<circle cx="435.60" cy="200" r="3.6" fill="#4c5398" opacity="0.72"/>
+<circle cx="475.32" cy="202" r="3.6" fill="#4c5398" opacity="0.72"/>
+<path d="M387.00 187l7 8 -7 8 -7 -8Z" fill="#4c5398" stroke="white"/>
+<text x="84" y="237" font-size="14">S2 · 2 s · fixe</text>
+<circle cx="323.15" cy="225" r="3.6" fill="#146e65" opacity="0.72"/>
+<circle cx="384.32" cy="227" r="3.6" fill="#146e65" opacity="0.72"/>
+<circle cx="391.40" cy="229" r="3.6" fill="#146e65" opacity="0.72"/>
+<circle cx="421.93" cy="231" r="3.6" fill="#146e65" opacity="0.72"/>
+<circle cx="513.60" cy="233" r="3.6" fill="#146e65" opacity="0.72"/>
+<circle cx="384.19" cy="235" r="3.6" fill="#146e65" opacity="0.72"/>
+<circle cx="478.27" cy="237" r="3.6" fill="#146e65" opacity="0.72"/>
+<circle cx="376.19" cy="239" r="3.6" fill="#146e65" opacity="0.72"/>
+<path d="M409.13 224l7 8 -7 8 -7 -8Z" fill="#146e65" stroke="white"/>
+<text x="84" y="271" font-size="14">S2 · 2 s · adaptatif</text>
+<circle cx="261.09" cy="259" r="3.6" fill="#4c5398" opacity="0.72"/>
+<circle cx="380.25" cy="261" r="3.6" fill="#4c5398" opacity="0.72"/>
+<circle cx="412.12" cy="263" r="3.6" fill="#4c5398" opacity="0.72"/>
+<circle cx="500.41" cy="265" r="3.6" fill="#4c5398" opacity="0.72"/>
+<circle cx="509.22" cy="267" r="3.6" fill="#4c5398" opacity="0.72"/>
+<circle cx="314.38" cy="269" r="3.6" fill="#4c5398" opacity="0.72"/>
+<circle cx="476.94" cy="271" r="3.6" fill="#4c5398" opacity="0.72"/>
+<circle cx="403.38" cy="273" r="3.6" fill="#4c5398" opacity="0.72"/>
+<path d="M407.22 258l7 8 -7 8 -7 -8Z" fill="#4c5398" stroke="white"/>
+<text x="84" y="305" font-size="14">S2 · 4 s · fixe</text>
+<circle cx="326.74" cy="293" r="3.6" fill="#146e65" opacity="0.72"/>
+<circle cx="352.41" cy="295" r="3.6" fill="#146e65" opacity="0.72"/>
+<circle cx="253.25" cy="297" r="3.6" fill="#146e65" opacity="0.72"/>
+<circle cx="406.69" cy="299" r="3.6" fill="#146e65" opacity="0.72"/>
+<circle cx="718.97" cy="301" r="3.6" fill="#146e65" opacity="0.72"/>
+<circle cx="304.84" cy="303" r="3.6" fill="#146e65" opacity="0.72"/>
+<circle cx="399.65" cy="305" r="3.6" fill="#146e65" opacity="0.72"/>
+<circle cx="186.92" cy="307" r="3.6" fill="#146e65" opacity="0.72"/>
+<path d="M368.68 292l7 8 -7 8 -7 -8Z" fill="#146e65" stroke="white"/>
+<text x="84" y="339" font-size="14">S2 · 4 s · adaptatif</text>
+<circle cx="347.48" cy="327" r="3.6" fill="#4c5398" opacity="0.72"/>
+<circle cx="371.12" cy="329" r="3.6" fill="#4c5398" opacity="0.72"/>
+<circle cx="212.50" cy="331" r="3.6" fill="#4c5398" opacity="0.72"/>
+<circle cx="548.36" cy="333" r="3.6" fill="#4c5398" opacity="0.72"/>
+<circle cx="690.86" cy="335" r="3.6" fill="#4c5398" opacity="0.72"/>
+<circle cx="304.15" cy="337" r="3.6" fill="#4c5398" opacity="0.72"/>
+<circle cx="370.91" cy="339" r="3.6" fill="#4c5398" opacity="0.72"/>
+<circle cx="223.55" cy="341" r="3.6" fill="#4c5398" opacity="0.72"/>
+<path d="M383.62 326l7 8 -7 8 -7 -8Z" fill="#4c5398" stroke="white"/>
+<text x="461" y="403" font-size="14">Nats par octet · seuil de gain moyen en orange</text>
+</g></svg>

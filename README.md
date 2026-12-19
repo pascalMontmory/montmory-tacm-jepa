@@ -2,7 +2,7 @@
 
 [English](README.en.md) · [Audit mathématique](mathematical_audit/) · [Littérature](literature/) · [Protocoles](protocols/) · [Données](results/) · [Reproduction](README.en.md#reproduce)
 
-## LM-01 à LM-22 · Entraîner un modèle de langage hors JEPA
+## LM-01 à LM-24 · Entraîner un modèle de langage hors JEPA
 
 Les six premiers essais utilisent un petit Transformer par caractère.
 LM-07 et LM-08 évaluent SmolLM2-135M gelé sur huit ouvrages.
@@ -30,6 +30,8 @@ LM-07 et LM-08 évaluent SmolLM2-135M gelé sur huit ouvrages.
 | [LM-16 à LM-20](experiments/lm16-20/) | Apprendre davantage en 256 mises à jour ? | 112 entraînements. LM-16 améliore 16 paires sur 16, avec un gain inférieur au seuil pratique. |
 | [LM-21](experiments/lm21/) | Réduire la variance du gradient de sortie sans biais ? | Gain précoce sur le petit Transformer à poids partagés, perdu à 1 024 pas. Variance réduite sur SmolLM2 à poids fixes. |
 | [LM-22](experiments/lm22/) | Adapter la correction ou la diminuer progressivement ? | À 1 024 pas, 13 victoires sur 16 face au dense et 8 sur 16 face au fixe pour le poids adaptatif. |
+| [LM-23](experiments/lm23/) | Que reste-t-il à temps CPU égal ? | À quatre secondes, 10 victoires sur 16 pour chaque correction. Critères non atteints. |
+| [LM-24](experiments/lm24/) | Que donne un ajustement complet de SmolLM2 ? | Après douze mises à jour, la correction gagne deux paires sur quatre. |
 
 Depuis la racine, `bash experiments/check_lm.sh` vérifie les empreintes des
 sources Lean locales et recalcule les statistiques sans réentraînement.
