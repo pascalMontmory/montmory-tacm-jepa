@@ -1,0 +1,15 @@
+Lean (version 4.8.0, x86_64-unknown-linux-gnu, commit df668f00e6c0, Release)
+1844b10f220ad912d001673efd73a9266e4d6424
+84b89bdf9d121af932b6b756d176fbd88dd7fa4820c86cae654d6682c1116afb  PRNG/FiniteLaw.lean
+6da49fb65ed4543520e731427c39fd81be7b4cd6bb5d27c610c0eb9057128829  PRNG/FiniteKernel.lean
+96de5431db34357b072684843d16542d8d0bc1a808281289432308d61e21f47a  PRNG/LawOperations.lean
+e03919ab7260398f409cf7d6e309f3483af239054b16069cb9e6a73ad2c53fb9  PRNG/CertifiedControl.lean
+6be02f27f7332b78d8cd08b646ae1030f520d53cc166a8aefc05ecebb932ee9b  PRNG/PredictableControl.lean
+c97b638e423309b5088cd69932bd7fd73df8e46bd2d185935eba8308fce57ca1  PRNG/MeanSquareSampling.lean
+6928007228b54813454b4642da1cf6c8483a9c63ef4c9f3684a40938df071d4e  PRNG/FiniteProbability.lean
+af0ef6e877c67458c93d703942c4896eb03b42d7bcdf4cc2f869b3da9490c74d  PRNG/DrawBudget.lean
+3cd9c25966ea50bd13d8cc91d99f66d11e3286fb41f008bbbc514c401d7c6fdd  PRNG/ConditionalAveraging.lean
+464c6893078c526c06b50e03dce67243c265e3d26a318e5871e3fb03d884ff0d  Stratified.lean
+'stratified_noise' depends on axioms: [propext, Quot.sound, Classical.choice]
+`#`-commands, such as '#print', are not allowed in 'Mathlib' [linter.hashCommand]
+exit=0

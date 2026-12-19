@@ -1,0 +1,5 @@
+Lean (version 4.8.0, x86_64-unknown-linux-gnu, commit df668f00e6c0, Release)
+58e814b6054e0bb150adc23608021774f3af4674a0afd88e063f1adf760f7684  Horizon.lean
+'corrected' depends on axioms: [propext]
+'secondMoment' does not depend on any axioms
+exit=0

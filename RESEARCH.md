@@ -212,3 +212,29 @@ séparé à budget égal. Dans [AB-22](experiments/world_ab22/), l'interaction
 calendrier × sélection atteint +6,24 points, IC simultané [−0,10 ; +12,57].
 Le classement actif initial utilise une tête aléatoire. Comparer les dates
 après une phase supervisée commune et dissocier choix et accès aux cibles.
+
+## 2026-12-19 · LM-01, entraînement autorégressif hors JEPA
+
+[Protocole, preuves, mesures et rejeu](experiments/lm01/). La persistance
+de l'horizon auxiliaire corrigée par probabilité inverse échoue au critère
+sur Tiny Shakespeare. Depuis la racine, `python experiments/lm01/check.py experiments/lm01/raw.csv`.
+Prochaine obligation proposée, isoler le rappel contextuel à temps égal.
+Ce cycle est indépendant des expériences JEPA.
+
+## 2026-12-19 · LM-02, calibration par la bibliothèque Lean
+
+[Preuve, protocole, résultats et rejeu](experiments/lm02/). Import direct
+de PRNG.CertifiedControl. Le poids quadratique échoue au critère principal
+sur deux textes. Le mélange après entraînement bat la table seule dans les
+16 paires, avec résultat partagé contre la grille. Vérifier sur de nouveaux
+textes avec un réseau plus entraîné. Depuis experiments/lm02, lancer
+`python check.py raw.csv posthoc.csv`.
+
+## 2026-12-19 · LM-03, variance du gradient et composition des lots
+
+[Étude et reproduction](experiments/lm03/). La stratification selon la
+rareté réduit le bruit estimé au pas 200 en moyenne sur chaque texte.
+Aucun gain final établi. Vérifier les trois études avec
+`bash experiments/check_lm.sh`. Prochaine question, estimer sur données
+d'entraînement si les moyennes de gradient entre groupes restent distinctes
+au cours de l'apprentissage avant de lancer une nouvelle campagne.

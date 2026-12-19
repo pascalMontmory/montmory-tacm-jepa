@@ -2,6 +2,19 @@
 
 [French report and tables](README.md) · [Methods](docs/methods.md) · [Sources](literature/) · [Protocols](protocols/)
 
+## LM-01 to LM-03 · Autoregressive language modelling
+
+Three CPU studies use a small character-level Transformer. Lean checks
+estimator identities. The experiments do not establish gains for large models.
+
+- [LM-01](experiments/lm01/) — Persistent horizon sampling beats independent sampling in three of eight Shakespeare runs.
+- [LM-02](experiments/lm02/) — During training, the calibrated frequency prior beats a fixed weight of 0.9 on *Fantine* and loses on Shakespeare.
+- [LM-03](experiments/lm03/) — Stratifying windows by character rarity lowers estimated gradient noise at step 200 on average. Final test loss differences remain inconclusive.
+
+Run `bash experiments/check_lm.sh` to check local Lean source hashes and
+recompute statistics from the recorded data. Each study includes its
+protocol, Lean source, raw measurements and replay commands.
+
 ## AB-20 through AB-22 · Which labels to acquire and when?
 
 A small JEPA is evaluated on 512 held-out contexts per seed. Policies acquire at most 64 delayed labels. The useful bit remains visible in the input.

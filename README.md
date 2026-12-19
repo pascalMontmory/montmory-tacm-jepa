@@ -2,6 +2,23 @@
 
 [English](README.en.md) · [Audit mathématique](mathematical_audit/) · [Littérature](literature/) · [Protocoles](protocols/) · [Données](results/) · [Reproduction](README.en.md#reproduce)
 
+## LM-01 à LM-03 · Entraîner un modèle de langage hors JEPA
+
+Trois expériences CPU sur un petit Transformer causal au niveau caractère.
+Les preuves Lean portent sur les estimateurs. Les mesures sur Shakespeare
+et *Fantine* ne permettent pas de conclure à un gain sur les grands modèles.
+
+| Étude | Question | Résultat |
+|---|---|---|
+| [LM-01](experiments/lm01/) | Garder le même horizon auxiliaire entre lots ? | Trois gains sur huit face au tirage indépendant sur Shakespeare. |
+| [LM-02](experiments/lm02/) | Quel poids donner aux fréquences locales ? | Le poids calculé bat 0,9 sur *Fantine* et perd sur Shakespeare pendant l'entraînement. |
+| [LM-03](experiments/lm03/) | Répartir les fenêtres par rareté dans les lots ? | Bruit estimé plus faible à 200 pas, gain final incertain. |
+
+Depuis la racine, `bash experiments/check_lm.sh` vérifie les empreintes des
+sources Lean locales et recalcule les statistiques sans réentraînement.
+Chaque dossier fournit son protocole, ses données et les instructions de
+compilation et de rejeu. [Journal de recherche](RESEARCH.md).
+
 ## AB-20 à AB-22 · Quelles cibles acquérir et quand ?
 
 Sur un petit JEPA, 512 contextes sont réservés au test à chaque graine. Les politiques reçoivent au plus 64 cibles futures. Le bit utile reste visible en entrée.
