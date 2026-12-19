@@ -372,3 +372,12 @@ partagés, 24 paires favorables sur 24 à 256 pas, puis 4 sur 8 à 1 024 pas
 dans la série prolongée. Deux populations de SmolLM2 à checkpoint fixe
 montrent une réduction de 16,20 % et 19,02 % de la variance du gradient
 de la matrice partagée. La convergence de SmolLM2 reste à tester.
+
+## 2026-12-19 · LM-22, correction adaptative et extinction
+
+[80 entraînements, transfert et preuves Lean](experiments/lm22/).
+Le coefficient adaptatif gagne 13 fois sur 16 face au témoin dense,
+mais 8 fois sur 16 face au fixe. L'extinction progressive ne dépasse
+pas le fixe en moyenne. Sur deux nouvelles populations de SmolLM2 à
+poids fixes, les coefficients de LM-21 réduisent la variance du gradient
+de la matrice partagée de 21,42 % et 18,56 %.
