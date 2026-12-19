@@ -347,3 +347,12 @@ dans l’attention étudiée. Prochaine vérification utile, mesurer les gradien
 seuils sur quatre passages distincts mais représentent 0,079 % des produits
 QK et AV sur les 30 blocs. Le partage simultané sur 35 têtes dans 17 blocs
 atteint 3,024 % d'erreur relative de gradient malgré la sélection locale.
+
+## 2026-12-19 · LM-15, moments des MLP et gradients sélectifs
+
+[Preuves et résultats](experiments/lm15/). À 6,25 % de canaux retirés,
+les seconds moments améliorent la sélection mais les gradients dérivent
+de 39 à 72 %. Le gel des neuf matrices choisies conserve la perte à poids
+fixes et produit 6,92 à 8,86 % d'erreur. Avec des masques par canal et
+1 % d'erreur admissible, le plafond observé sur quatre passages distincts
+reste sous 0,61 % des produits des MLP avant et arrière.

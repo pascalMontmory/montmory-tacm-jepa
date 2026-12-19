@@ -1,0 +1,14 @@
+Lean (version 4.8.0, x86_64-unknown-linux-gnu, commit df668f00e6c0, Release)
+1844b10f220ad912d001673efd73a9266e4d6424
+84b89bdf9d121af932b6b756d176fbd88dd7fa4820c86cae654d6682c1116afb  PRNG/FiniteLaw.lean
+80726f89e579819512bf1502f08d6bfcff52919a937bbb76fb02224577c85734  PRNG/MomentReduction.lean
+3aeeb012957f9c6a781d099a7478463c4f228b3db8e4f6ddf0474e4e3b2cb7df  Budget.lean
+'LM15.one_channel' depends on axioms: [propext, Quot.sound, Classical.choice]
+`#`-commands, such as '#print', are not allowed in 'Mathlib' [linter.hashCommand]
+'LM15.two_channels' depends on axioms: [propext, Classical.choice, Quot.sound]
+`#`-commands, such as '#print', are not allowed in 'Mathlib' [linter.hashCommand]
+'LM15.frozen_error' depends on axioms: [propext, Quot.sound, Classical.choice]
+`#`-commands, such as '#print', are not allowed in 'Mathlib' [linter.hashCommand]
+'LM15.cheapest' depends on axioms: [propext, Quot.sound, Classical.choice]
+`#`-commands, such as '#print', are not allowed in 'Mathlib' [linter.hashCommand]
+exit=0

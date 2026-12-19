@@ -2,7 +2,7 @@
 
 [French report and tables](README.md) · [Methods](docs/methods.md) · [Sources](literature/) · [Protocols](protocols/)
 
-## LM-01 to LM-14 · Autoregressive language modelling
+## LM-01 to LM-15 · Autoregressive language modelling
 
 LM-01 through LM-06 use a small character-level Transformer. LM-07
 and LM-08 evaluate frozen SmolLM2-135M with a book-specific frequency table.
@@ -23,6 +23,7 @@ LM-09 measures full-parameter SGD steps and checks output gradients on CPU.
 - [LM-12](experiments/lm12/) — Rank-48 PCA screens 15.90% of visible scores at 1% mass. Filtering costs more multiplications than it saves.
 - [LM-13](experiments/lm13/) — Sharing prefix values on two heads saves 5.45% of local QK and AV products with under 1% relative output error on each of four adjacent windows.
 - [LM-14](experiments/lm14/) — Full-parameter gradient checks pass for LM-13. Sharing across 35 heads fails the loss or gradient threshold on every test window.
+- [LM-15](experiments/lm15/) — MLP channel removal and selective weight gradients. All four variants exceed 1% relative gradient error.
 
 Run `bash experiments/check_lm.sh` to check local Lean source hashes and
 recompute statistics from the recorded data. Each study includes its
