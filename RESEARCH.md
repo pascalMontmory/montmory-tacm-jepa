@@ -238,3 +238,14 @@ Aucun gain final établi. Vérifier les trois études avec
 `bash experiments/check_lm.sh`. Prochaine question, estimer sur données
 d'entraînement si les moyennes de gradient entre groupes restent distinctes
 au cours de l'apprentissage avant de lancer une nouvelle campagne.
+
+## 2026-12-19 · LM-04, budget de cibles et seuil de réallocation
+
+[Protocole, résultats et six preuves Lean](experiments/lm04/). Sur 64
+entraînements, aucun des six contrastes ne satisfait le critère annoncé.
+Pour quatre groupes et douze fenêtres, une dispersion des variances
+estimées dans un rapport maximal de deux suffit à garantir l'optimalité
+du partage égal. Les 16 diagnostics restent dans ce régime. Arrêt de cette
+variante. Avant tout nouvel essai de quotas, vérifier sur l'entraînement
+que la répartition peut changer et quantifier le gain maximal face au coût
+du diagnostic. Rejeu des contrôles par `bash experiments/check_lm.sh`.

@@ -2,9 +2,9 @@
 
 [English](README.en.md) · [Audit mathématique](mathematical_audit/) · [Littérature](literature/) · [Protocoles](protocols/) · [Données](results/) · [Reproduction](README.en.md#reproduce)
 
-## LM-01 à LM-03 · Entraîner un modèle de langage hors JEPA
+## LM-01 à LM-04 · Entraîner un modèle de langage hors JEPA
 
-Trois expériences CPU sur un petit Transformer causal au niveau caractère.
+Quatre expériences CPU sur un petit Transformer causal au niveau caractère.
 Les preuves Lean portent sur les estimateurs. Les mesures sur Shakespeare
 et *Fantine* ne permettent pas de conclure à un gain sur les grands modèles.
 
@@ -13,6 +13,7 @@ et *Fantine* ne permettent pas de conclure à un gain sur les grands modèles.
 | [LM-01](experiments/lm01/) | Garder le même horizon auxiliaire entre lots ? | Trois gains sur huit face au tirage indépendant sur Shakespeare. |
 | [LM-02](experiments/lm02/) | Quel poids donner aux fréquences locales ? | Le poids calculé bat 0,9 sur *Fantine* et perd sur Shakespeare pendant l'entraînement. |
 | [LM-03](experiments/lm03/) | Répartir les fenêtres par rareté dans les lots ? | Bruit estimé plus faible à 200 pas, gain final incertain. |
+| [LM-04](experiments/lm04/) | Réduire les cibles de 25 % grâce aux quotas ? | Les 16 diagnostics gardent le partage égal. La perte dépasse la marge fixée sur les deux textes. |
 
 Depuis la racine, `bash experiments/check_lm.sh` vérifie les empreintes des
 sources Lean locales et recalcule les statistiques sans réentraînement.
