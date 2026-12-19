@@ -340,3 +340,10 @@ sur les neuf têtes donne 17,40 % d’erreur relative. Conserver les masses
 et limiter le partage aux têtes 3 et 4 donne entre 0,63 % et 0,98 % sur
 quatre fenêtres adjacentes. Le compte de produits évités reste à 5,45 %
 dans l’attention étudiée. Prochaine vérification utile, mesurer les gradients.
+
+## 2026-12-19 · LM-14, carte des 270 têtes et gradients
+
+[Mesures et preuves](experiments/lm14/). Les deux têtes LM-13 passent les
+seuils sur quatre passages distincts mais représentent 0,079 % des produits
+QK et AV sur les 30 blocs. Le partage simultané sur 35 têtes dans 17 blocs
+atteint 3,024 % d'erreur relative de gradient malgré la sélection locale.

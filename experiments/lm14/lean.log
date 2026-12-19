@@ -1,0 +1,10 @@
+Lean (version 4.8.0, x86_64-unknown-linux-gnu, commit df668f00e6c0, Release)
+1844b10f220ad912d001673efd73a9266e4d6424
+d0c72fa79baff2c39d2f3987b22749daf8c775f9a887a37fead3c47b7697b7af  Gradient.lean
+'LM14.shared_pullback' depends on axioms: [propext, Classical.choice, Quot.sound]
+`#`-commands, such as '#print', are not allowed in 'Mathlib' [linter.hashCommand]
+'LM14.dense_pullback' depends on axioms: [propext, Classical.choice, Quot.sound]
+`#`-commands, such as '#print', are not allowed in 'Mathlib' [linter.hashCommand]
+'LM14.gap' depends on axioms: [propext, Classical.choice, Quot.sound]
+`#`-commands, such as '#print', are not allowed in 'Mathlib' [linter.hashCommand]
+exit=0
