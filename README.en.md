@@ -2,10 +2,11 @@
 
 [French report and tables](README.md) · [Methods](docs/methods.md) · [Sources](literature/) · [Protocols](protocols/)
 
-## LM-01 to LM-06 · Autoregressive language modelling
+## LM-01 to LM-07 · Autoregressive language modelling
 
-Six CPU studies use a small character-level Transformer. Lean checks
-estimator identities. The experiments do not establish gains for large models.
+LM-01 through LM-06 use a small character-level Transformer. LM-07
+evaluates frozen SmolLM2-135M with a book-specific frequency table.
+These inference results do not establish a training speedup.
 
 - [LM-01](experiments/lm01/) — Persistent horizon sampling beats independent sampling in three of eight Shakespeare runs.
 - [LM-02](experiments/lm02/) — During training, the calibrated frequency prior beats a fixed weight of 0.9 on *Fantine* and loses on Shakespeare.
@@ -13,6 +14,7 @@ estimator identities. The experiments do not establish gains for large models.
 - [LM-04](experiments/lm04/) — All 16 pilots keep equal quotas. With 25% fewer training targets, mean loss increases beyond the chosen margin on both texts.
 - [LM-05](experiments/lm05/) — Histogram pairing beats uniform subsampling on gradient accuracy in 9 of 192 batches. Even optimal pairing with known gradients wins in only 66 batches.
 - [LM-06](experiments/lm06/) — Conditional calibration beats the fixed prior in 32 of 32 pairs. Most of the gain survives without retraining. The comparison with a global weight is inconclusive on Jules Verne.
+- [LM-07](experiments/lm07/) — Adaptive weighting misses its primary criterion. Simple probability interpolation lowers perplexity on all four initial excerpts and four disjoint book endings.
 
 Run `bash experiments/check_lm.sh` to check local Lean source hashes and
 recompute statistics from the recorded data. Each study includes its

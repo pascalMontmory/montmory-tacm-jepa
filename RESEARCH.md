@@ -271,3 +271,14 @@ la majeure partie du gain. Vérifier par `bash experiments/check_lm.sh`.
 Prochaine question, comparer à budget de calibration identique le réglage
 des scores finaux du réseau gelé et celui de la table seule, sur des textes
 nouveaux. Ne pas attribuer le gain actuel à l'optimisation du Transformer.
+
+## 2026-12-19 · LM-07, SmolLM2-135M gelé
+
+[Protocole, preuves, grilles et contrôle sur les fins de livres](experiments/lm07/).
+La règle adaptative bat les deux références sur Fantine seulement. Le
+mélange direct des probabilités, témoin descriptif, améliore les quatre
+extraits puis les quatre fins de livres sans recalibration. Chaque table
+utilise les 80 % initiaux du même texte. Le modèle reçoit des contextes
+courts. Contrôles par `bash experiments/check_lm.sh`. Prochaine obligation,
+comparer le mélange à un modèle doté d'un contexte plus long sur de
+nouveaux ouvrages, avec un budget de mémoire et de latence explicite.

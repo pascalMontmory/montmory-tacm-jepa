@@ -39,3 +39,18 @@ theorem uniform_factor (c : ℝ) (hc : 0 < c) (y : V) :
 #print axioms tilted
 #print axioms target_improves
 #print axioms uniform_factor
+
+-- Supplement for direct probability mixing. If the table is wrong,
+-- the mixture retains at least (1-b) times the raw model probability.
+theorem mix_floor (x y b : ℝ) (hy : 0 ≤ y) (hb : 0 ≤ b) :
+    (1-b)*x ≤ (1-b)*x + b*y :=
+  le_add_of_nonneg_right (mul_nonneg hb hy)
+
+theorem mix_gain (x y b : ℝ) (hb : 0 < b) :
+    x < (1-b)*x+b*y ↔ x < y := by
+  have hmul : b * x < b * y ↔ x < y := mul_lt_mul_left hb
+  rw [← hmul]
+  constructor <;> intro h <;> linarith
+
+#print axioms mix_floor
+#print axioms mix_gain

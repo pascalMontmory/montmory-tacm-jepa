@@ -75,8 +75,7 @@ def losses(scores, target, q, support):
     return code, result
 
 
-@torch.inference_mode()
-def measure(folder, paths, output):
+def load(folder):
     from transformers import AutoModelForCausalLM, AutoTokenizer
     for line in Path(__file__).with_name('model.sha256').read_text().splitlines():
         digest, name = line.split()
@@ -87,6 +86,12 @@ def measure(folder, paths, output):
     model.eval().requires_grad_(False)
     assert model.num_parameters() == 134515008 and len(tok) == model.config.vocab_size
     assert not any(p.requires_grad for p in model.parameters())
+    return model, tok
+
+
+@torch.inference_mode()
+def measure(folder, paths, output):
+    model, tok = load(folder)
     output.mkdir()
     with (output/'grid.csv').open('w') as f, (output/'books.csv').open('w') as info:
         writer = csv.writer(f, lineterminator='\n')
