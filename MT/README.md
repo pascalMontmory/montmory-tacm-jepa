@@ -1,0 +1,15 @@
+# MT · Apprentissage tensoriel spectral incrémental
+
+Série autonome. Les programmes utilisent Python et NumPy, sans importer
+les expériences LM ou JEPA. La première étude reprend la question de
+couverture partielle envisagée sous le numéro LM-27.
+
+| Étude | Question | État |
+|---|---|---|
+| [MT-01](mt01/) | Peut-on apprendre des relations sans gradient ? | Mesurée sur une relation finie |
+| MT-02 | Peut-on retrouver une information manquante dans plusieurs directions ? | Prévue |
+| MT-03 | Le rang peut-il évoluer automatiquement ? | Prévue |
+| MT-04 | Peut-on apprendre continuellement sans oubli catastrophique ? | Prévue |
+| MT-05 | Peut-on généraliser à des combinaisons jamais observées ? | Prévue |
+| MT-06 | Peut-on apprendre du texte brut avec cette architecture ? | Prévue |
+| MT-07 | Quel résultat face à un Transformer et un JEPA à budget égal ? | Prévue |
