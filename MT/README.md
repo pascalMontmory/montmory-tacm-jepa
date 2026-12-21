@@ -1,6 +1,6 @@
 # MT · Apprentissage tensoriel spectral incrémental
 
-Série autonome. Les programmes utilisent Python et NumPy, avec PyTorch pour MT-07 à MT-09 et SciPy pour MT-10. Ils ne chargent pas
+Série autonome. Les programmes utilisent Python et NumPy, avec PyTorch pour MT-07 à MT-09 et SciPy pour MT-10 et MT-11. Ils ne chargent pas
 les expériences LM ou JEPA. La première étude reprend la question de
 couverture partielle envisagée sous le numéro LM-27.
 
@@ -16,3 +16,4 @@ couverture partielle envisagée sous le numéro LM-27.
 | [MT-08](mt08/) | Le départ spectral accélère-t-il l’apprentissage ? | Critère manqué à 128 pas. À 512 pas, 2,566 bits par octet contre 2,544 avec le trigramme. |
 | [MT-09](mt09/) | Le mélange adaptatif avec le spectral améliore-t-il le trigramme ? | À 512 pas, gain sur un livre sur quatre face au trigramme seul |
 | [MT-10](mt10/) | Les contextes de mots apportent-ils un gain ? | Huit textes, faible avantage de la projection face aux mêmes clés, sans gain systématique face aux octets longs |
+| [MT-11](mt11/) | Adapter les poids aux contextes disponibles ? | Gain sur huit textes face aux poids fixes. La projection ajoute 0,00092 bit par octet de gain. |

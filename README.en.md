@@ -2,7 +2,7 @@
 
 [French report and tables](README.md) · [Methods](docs/methods.md) · [Sources](literature/) · [Protocols](protocols/)
 
-[Spectral learning studies MT-01 to MT-10](MT/) · [Four-book CPU comparison](MT/mt07/) · [Spectral initialization](MT/mt08/) · [Adaptive weighting](MT/mt09/) · [Context hierarchy](MT/mt10/)
+[Spectral learning studies MT-01 to MT-11](MT/) · [Four-book CPU comparison](MT/mt07/) · [Spectral initialization](MT/mt08/) · [Adaptive weighting](MT/mt09/) · [Context hierarchy](MT/mt10/) · [Variable context](MT/mt11/)
 
 ## LM-01 to LM-24 · Autoregressive language modelling
 
