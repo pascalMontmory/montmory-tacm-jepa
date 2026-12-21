@@ -38,3 +38,5 @@ python lm22/plot.py lm22/results --check
 python lm23/check.py lm23/results
 python lm23/plot.py lm23/results --check
 python lm24/check.py lm24/results.csv
+(cd lm25 && sha256sum -c protocol.sha256 && python test_lm25.py && python check.py results)
+(cd lm26 && sha256sum -c protocol.sha256 && python check.py results)

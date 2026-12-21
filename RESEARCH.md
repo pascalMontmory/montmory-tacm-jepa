@@ -390,3 +390,20 @@ Le fixe gagne 7 paires sur 8 à deux secondes dans chacune des séries.
 [LM-24](experiments/lm24/) applique la correction à SmolLM2-135M pendant
 douze pas SGD sur tous les paramètres. Les deux passages donnent des
 écarts de signes opposés. Aucun des critères principaux n'est atteint.
+
+## 2026-12-21 · LM-25, mémoire et classement contrastif
+
+[LM-25](experiments/lm25/) évalue SmolLM2-135M gelé sur 100 calculs en
+deux étapes. L'hybride réussit 78 cas contre 80 en brut. Le contraste
+et le témoin neutre font les mêmes choix (81 réussites). Le contexte de
+deux jetons de la table est constant. Un prochain test devrait distinguer
+les opérandes et garder un témoin neutre. Vérification hors ligne avec
+`python3 experiments/lm25/check.py experiments/lm25/results`.
+
+## 2026-12-21 · LM-26, apprentissage spectral
+
+[LM-26](experiments/lm26/) reconstruit les dix transitions du reste
+modulo cinq. Le contrôle complémentaire avec Adam et erreur quadratique
+égale les 3 328 succès du modèle spectral. La question ouverte porte
+sur la couverture partielle des exemples courts. Vérifier avec
+`python experiments/lm26/check.py experiments/lm26/results`.

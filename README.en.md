@@ -2,7 +2,7 @@
 
 [French report and tables](README.md) · [Methods](docs/methods.md) · [Sources](literature/) · [Protocols](protocols/)
 
-## LM-01 to LM-24 · Autoregressive language modelling
+## LM-01 to LM-26 · Autoregressive language modelling
 
 LM-01 through LM-06 use a small character-level Transformer. LM-07
 and LM-08 evaluate frozen SmolLM2-135M with a book-specific frequency table.
@@ -29,6 +29,8 @@ LM-09 measures full-parameter SGD steps and checks output gradients on CPU.
 - [LM-22](experiments/lm22/) — Adaptive control wins 13 of 16 pairs against dense training and 8 of 16 against fixed control at 1,024 steps.
 - [LM-23](experiments/lm23/) — Fixed and adaptive controls each win 10 of 16 pairs at a four-second CPU budget. Neither meets the criteria.
 - [LM-24](experiments/lm24/) — Full SmolLM2 fine-tuning with SGD. The correction wins two of four pairs after twelve steps.
+- [LM-25](experiments/lm25/) — On 100 constrained arithmetic problems the hybrid solves 78, the base model 80, and both contrastive and neutral prompts 81.
+- [LM-26](experiments/lm26/) — Spectral learning solves all 3,328 binary remainder tests. Adam with squared error ties it in all five runs.
 
 Run `bash experiments/check_lm.sh` to check local Lean source hashes and
 recompute statistics from the recorded data. Each study includes its
