@@ -2,6 +2,8 @@
 
 [French report and tables](README.md) · [Methods](docs/methods.md) · [Sources](literature/) · [Protocols](protocols/)
 
+[Spectral learning studies MT-01 to MT-07](MT/) · [Four-book CPU comparison](MT/mt07/)
+
 ## LM-01 to LM-24 · Autoregressive language modelling
 
 LM-01 through LM-06 use a small character-level Transformer. LM-07
