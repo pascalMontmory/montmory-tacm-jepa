@@ -2,7 +2,7 @@
 
 [French report and tables](README.md) · [Methods](docs/methods.md) · [Sources](literature/) · [Protocols](protocols/)
 
-[Spectral learning studies MT-01 to MT-07](MT/) · [Four-book CPU comparison](MT/mt07/)
+[Spectral learning studies MT-01 to MT-08](MT/) · [Four-book CPU comparison](MT/mt07/) · [Spectral initialization](MT/mt08/)
 
 ## LM-01 to LM-24 · Autoregressive language modelling
 

@@ -1,6 +1,6 @@
 # MT · Apprentissage tensoriel spectral incrémental
 
-Série autonome. Les programmes utilisent Python et NumPy, avec PyTorch pour MT-07. Ils ne chargent pas
+Série autonome. Les programmes utilisent Python et NumPy, avec PyTorch pour MT-07 et MT-08. Ils ne chargent pas
 les expériences LM ou JEPA. La première étude reprend la question de
 couverture partielle envisagée sous le numéro LM-27.
 
@@ -13,3 +13,4 @@ couverture partielle envisagée sous le numéro LM-27.
 | [MT-05](mt05/) | Peut-on généraliser à des combinaisons jamais observées ? | 100 automates sur 100 à la profondeur quatre, sous hypothèse de composition |
 | [MT-06](mt06/) | Peut-on apprendre du texte brut avec cette architecture ? | Quatre livres, meilleur que le bigramme, derrière le trigramme |
 | [MT-07](mt07/) | Quel résultat sous un même plafond CPU ? | Transformer 2,581, spectral 2,693, variante JEPA 2,978 bits par octet |
+| [MT-08](mt08/) | Le départ spectral accélère-t-il l’apprentissage ? | Critère manqué à 128 pas. À 512 pas, 2,566 bits par octet contre 2,544 avec le trigramme. |
