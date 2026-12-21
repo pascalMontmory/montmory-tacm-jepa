@@ -2,7 +2,7 @@
 
 [English](README.en.md) · [Audit mathématique](mathematical_audit/) · [Littérature](literature/) · [Protocoles](protocols/) · [Données](results/) · [Reproduction](README.en.md#reproduce)
 
-[Études MT-01 à MT-11](MT/) · [Comparaison sur quatre livres](MT/mt07/) · [Initialisation spectrale](MT/mt08/) · [Mélange adaptatif](MT/mt09/) · [Hiérarchie de contextes](MT/mt10/) · [Contexte variable](MT/mt11/)
+[Études MT-01 à MT-12](MT/) · [Comparaison sur quatre livres](MT/mt07/) · [Initialisation spectrale](MT/mt08/) · [Mélange adaptatif](MT/mt09/) · [Hiérarchie de contextes](MT/mt10/) · [Contexte variable](MT/mt11/) · [Mémoire de suffixes](MT/mt12/)
 
 ## LM-01 à LM-24 · Entraîner un modèle de langage hors JEPA
 
