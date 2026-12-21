@@ -8,7 +8,7 @@ couverture partielle envisagée sous le numéro LM-27.
 |---|---|---|
 | [MT-01](mt01/) | Peut-on apprendre des relations sans gradient ? | Mesurée sur une relation finie |
 | [MT-02](mt02/) | Peut-on retrouver une information manquante dans plusieurs directions ? | Mesurée sur deux relations à cinq états |
-| MT-03 | Le rang peut-il évoluer automatiquement ? | Prévue |
+| [MT-03](mt03/) | Le rang peut-il évoluer automatiquement ? | Rang retrouvé sur sept tâches sans bruit, surestimé avec bruit |
 | MT-04 | Peut-on apprendre continuellement sans oubli catastrophique ? | Prévue |
 | MT-05 | Peut-on généraliser à des combinaisons jamais observées ? | Prévue |
 | MT-06 | Peut-on apprendre du texte brut avec cette architecture ? | Prévue |
