@@ -7,7 +7,7 @@ couverture partielle envisagée sous le numéro LM-27.
 | Étude | Question | État |
 |---|---|---|
 | [MT-01](mt01/) | Peut-on apprendre des relations sans gradient ? | Mesurée sur une relation finie |
-| MT-02 | Peut-on retrouver une information manquante dans plusieurs directions ? | Prévue |
+| [MT-02](mt02/) | Peut-on retrouver une information manquante dans plusieurs directions ? | Mesurée sur deux relations à cinq états |
 | MT-03 | Le rang peut-il évoluer automatiquement ? | Prévue |
 | MT-04 | Peut-on apprendre continuellement sans oubli catastrophique ? | Prévue |
 | MT-05 | Peut-on généraliser à des combinaisons jamais observées ? | Prévue |
